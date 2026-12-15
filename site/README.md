@@ -1,48 +1,72 @@
 # gustavocesarmarcelino.tech
 
-Source of the personal site for **Gustavo Marcelino** — a [now page](https://nownownow.com/about), followed by his work, research and contact details. It lives in the `site/` folder of [cYoren/cYoren](https://github.com/cYoren/cYoren).
-
-Live at **https://gustavocesarmarcelino.tech/**, served by a Cloudflare Worker with static assets. Run the commands below from this folder.
+Source of the physician personal site for **Gustavo Marcelino**. It lives in the `site/` folder of [cYoren/cYoren](https://github.com/cYoren/cYoren) and is served by a Cloudflare Worker with static assets at **https://gustavocesarmarcelino.tech/**.
 
 ## What is on the page
 
-- **Now** — a hero with a live São Paulo clock, the current focus in a short paragraph, and the ASCII Paper banner rendered live in WebGL. Moving the pointer stirs it. When motion is reduced or WebGL is unavailable, it falls back to the recorded still. The header, favicon and share image use the GC monogram in `public/assets/logo.svg`: one true vector path (2 subpaths, 66 cubic curves) that can be recoloured, rasterised, pixelated or dithered freely.
-- **Building now** — four featured projects. Stars, primary language and last-push dates refresh from GitHub on load.
-- **Right now on GitHub** — public repository and star counts, contributions in the last year, a 52-week contribution calendar and the latest public activity. Fetched by the Worker at `/api/github`, cached for five minutes, with a build-time snapshot as the first paint and fallback.
-- **Open-source works**, **Patches sent upstream**, **The day job**, **Research & code** — the rest of the profile, including the first-author case report and its DOI.
-- **Contact** — email with a copy button, GitHub, LinkedIn and ORCID.
-- Light and dark themes (system preference, with a toggle that remembers the choice), typographic scale, keyboard-friendly menu and 44 px tap targets.
+- **Hero**: name, role, cities (Limeira, Vinhedo e Iracemápolis), registration (CRM-SP placeholder), a portrait card and the "private practice in clinical neurology, soon" status. No private appointments are open right now.
+- **Sobre / About**: generalist physician with German citizenship, emergency medicine routine, residency in clinical neurology in Niedersachsen, Germany (starting soon), and the evidence-based writing on Instagram.
+- **Atuação / Practice**: emergency medicine today, clinical neurology next, health communication online.
+- **Conteúdo / Content**: the four latest Instagram posts (one carousel and three reels) with local thumbnails and links to the original posts. Post captions stay in Portuguese on both language pages. YouTube is linked as the place for long videos, coming later.
+- **Formação e credenciais / Training and credentials**: medical degree, residency, emergency practice and the first-author case report with its DOI.
+- **Também construo / I also build**: MedHub, OnCall.med, Datalyst and ASCII Paper, with the live WebGL ASCII Paper banner (still fallback under reduced motion, starts when it scrolls near view).
+- **Contato / Contact**: email with a copy button, plus Instagram, YouTube, GitHub, LinkedIn and ORCID.
+- **Footer**: copyright, registration and the informational disclaimer.
 
-## Stack
+## Languages
 
-- [Cloudflare Workers](https://developers.cloudflare.com/workers/) + [Workers Static Assets](https://developers.cloudflare.com/workers/static-assets/) configured in `wrangler.jsonc`.
-- Vanilla HTML, CSS and JavaScript. No build step, no framework, no third-party requests at runtime.
-- Self-hosted fonts: [Instrument Sans](https://fontsource.org/fonts/instrument-sans) and [JetBrains Mono](https://fontsource.org/fonts/jetbrains-mono) (SIL Open Font License).
+- `/` serves **Portuguese** when Cloudflare reports the visitor's country as Brazil (`request.cf.country` or `CF-IPCountry`), **English** otherwise. When no country is available (for example local dev) it falls back to `Accept-Language`, then English.
+- `/pt/` and `/en/` are explicit, shareable, indexable URLs with `hreflang` and canonical links.
+- The header toggle points to `/lang/pt` or `/lang/en`: the Worker sets a one-year `lang` cookie and returns to `/`, so the manual choice wins over geolocation afterwards. `/` with `?lang=pt` or `?lang=en` sets the same cookie.
+- HTML responses carry `Content-Language` and `Vary: Cookie, CF-IPCountry, Accept-Language`.
+
+## CRM placeholder
+
+`CRM-SP 000000` is a placeholder and appears in both pages (hero meta, profile card, training list, footer) and in the share images. When the real number arrives, replace every `CRM-SP 000000` in:
+
+- `public/pt/index.html`
+- `public/en/index.html`
+- `scripts/og.html`
+
+Then run `npm run og` to rebuild `public/assets/og-pt.png` and `public/assets/og-en.png`. The placeholder is marked with an HTML comment in the pages.
+
+## Instagram snapshot
+
+Instagram does not expose a public feed without a Meta token or a third-party widget. To keep the page static, fast and free of third-party scripts, the four latest posts were exported from Metricool on 2026-12-15 and are written directly into both language pages:
+
+- Cards live in `public/pt/index.html` and `public/en/index.html` inside `.ig-grid`.
+- Thumbnails live in `public/assets/instagram/` (`lpa.jpg`, `bracadeira.jpg`, `cafe.jpg`, `melatonina.jpg`, 720x900).
+- To refresh, replace the excerpts, dates, links and images in both files. Keep captions in Portuguese on the English page, since that is the language of the posts.
+- The handle is `@drgustavocesarmarcelino` and the channel for long videos is `UCBPAU9o39oeA5PO3cvym8Ow`.
 
 ## Project layout
 
 ```
 public/
-  index.html          the page; copy and project cards live here
-  styles.css          one stylesheet, tokens at the top, light + dark themes
-  app.js              theme, menu, scrollspy, clock, copy-email, GitHub widgets
-  404.html            not-found page (served by Workers assets)
-  _headers            security and cache headers
+  pt/index.html       Portuguese page (generated by hand, committed)
+  en/index.html       English page (generated by hand, committed)
+  styles.css          tokens, light and dark themes, all components
+  app.js              theme, menu, scrollspy, copy-email (localized)
   js/
     asciipaper.js     ASCII Paper renderer (vendored from the engine repo)
     fluid-field.js    pointer-driven fluid wake (vendored)
-    banner.js         wires the engine into the hero canvas
-  assets/             logo.svg (GC monogram master), favicons (SVG/ICO/PNG), og.png, ascii-still.png
-  fonts/              woff2 files
-  data/snapshot.json  last fetched GitHub data (generated by scripts/snapshot.mjs)
+    banner.js         wires the engine into the Projects frame, lazy start
+  assets/
+    logo.svg          GC monogram master (true vector path, currentColor)
+    favicon.svg/.ico/.png, apple-touch-icon.png
+    portrait.jpg      portrait, 460x460
+    instagram/        four post thumbnails, 720x900
+    ascii-still.png   still fallback for the banner
+    og-pt.png, og-en.png
+  fonts/              Instrument Sans, Instrument Sans italic, JetBrains Mono (woff2)
+  404.html            bilingual not-found page
+  _headers            security and cache headers for static assets
   robots.txt, sitemap.xml, llms.txt
 src/
-  index.js            Worker: www + /now redirects, /api/github, assets fallback
-  github.js           collects GitHub user, repos, events and contributions
+  index.js            Worker: language detection, /lang/*, /pt/ /en/, www and /now redirects
 scripts/
-  snapshot.mjs        writes public/data/snapshot.json (uses src/github.js)
-  og.mjs + og.html    renders the 1200x630 share image with headless Chromium
-  apple-touch-icon.svg  GC monogram on a dark tile, source for the 180px touch icon
+  og.mjs + og.html    renders both share images with headless Chromium
+  apple-touch-icon.svg  GC monogram on a dark tile, source for the 180px icon
 wrangler.jsonc        Worker, assets and custom domains
 ```
 
@@ -50,9 +74,10 @@ wrangler.jsonc        Worker, assets and custom domains
 
 | Route | Behaviour |
 | --- | --- |
-| `/` | The site (static `index.html`). |
-| `/api/github` | Live GitHub data as JSON, edge-cached for 5 minutes. Falls back to `data/snapshot.json` if GitHub is unavailable or rate-limited. |
-| `/now` | `301` to `/#now`. |
+| `/` | Portuguese for visitors from Brazil, English otherwise; remembers the `lang` cookie. |
+| `/pt/`, `/en/` | Explicit language versions. `/pt` and `/en` redirect to the slash versions. |
+| `/lang/pt`, `/lang/en` | Sets the language cookie and returns to `/`. Accepts `?next=/pt/` or `?next=/en/`. |
+| `/now` | `301` to `/`. |
 | `www.gustavocesarmarcelino.tech/*` | `301` to the apex domain. |
 | anything else | `404.html` with a `404` status. |
 
@@ -60,33 +85,47 @@ wrangler.jsonc        Worker, assets and custom domains
 
 ```bash
 npm install
-npm run snapshot   # refresh public/data/snapshot.json (optional)
 npm run dev        # wrangler dev on http://localhost:8787
 ```
+
+In local dev there is no Cloudflare country for the request, so `/` follows `Accept-Language`. To exercise the routing:
+
+```bash
+curl -I http://localhost:8787/                              # detected page
+curl -s http://localhost:8787/ -H 'CF-IPCountry: BR'       # should be Portuguese
+curl -s http://localhost:8787/ -H 'CF-IPCountry: DE'       # should be English
+curl -I http://localhost:8787/lang/pt                      # sets cookie, 302 to /
+curl -s -b 'lang=pt' http://localhost:8787/                # Portuguese regardless of country
+curl -I http://localhost:8787/pt/                          # explicit Portuguese URL
+curl -I http://localhost:8787/en/                          # explicit English URL
+```
+
+Direct `/pt/` and `/en/` are also available in the local browser.
 
 ## Deploy
 
 From `site/` in this repository:
 
 ```bash
-npm run snapshot   # optional, keeps the first paint fresh
+npm run og         # optional, rebuild share images after copy or CRM changes
 npm run deploy     # wrangler deploy
 ```
 
-Wrangler uses the logged-in OAuth session (`wrangler login`) or `CLOUDFLARE_API_TOKEN`. The custom domains for the apex and `www` are declared under `routes` in `wrangler.jsonc`, so deployment attaches them and provisions the certificates automatically.
-
-Optional: `npx wrangler secret put GITHUB_TOKEN` raises the GitHub API rate limit from 60 to 5,000 requests per hour. Without it, the Worker still works — responses are cached for five minutes and fall back to the snapshot.
+Wrangler uses the logged-in OAuth session (`wrangler login`) or `CLOUDFLARE_API_TOKEN`. The apex and `www` custom domains are declared under `routes` in `wrangler.jsonc`, so deployment attaches them and provisions certificates automatically.
 
 ## Updating the content
 
-- **"Now" copy and date** — edit the `.hero` section in `public/index.html` (`.hero-meta` for the date, `.hero-lede` for the copy). The `data-repo` attributes on cards and rows must match the repository names on GitHub for live stars, languages and push dates to fill in.
-- **GitHub widgets** — nothing to edit. `public/data/snapshot.json` is the first paint; `/api/github` replaces it with fresh data.
-- **Share image** — edit `scripts/og.html`, then `npm run og` (needs Chromium on `PATH`, or `CHROME=/path/to/chrome`).
+- Copy lives directly in `public/pt/index.html` and `public/en/index.html`. Keep both in step when changing facts, sections or links. The pages intentionally avoid em dashes (U+2014) and en dashes (U+2013) in visible copy.
+- The "Now" status items are the `.hero-status` block in the hero. Update the text when private appointments open or when the residency starts.
+- The portrait is `public/assets/portrait.jpg`; replace it with a newer photo at the same path to update both pages.
+- Registration number: see "CRM placeholder" above.
 
 ## Credits
 
-- **Monogram** — Gustavo Marcelino's GC mark, traced from the brand image into `public/assets/logo.svg`.
-- **ASCII Paper** — the renderer, GLSL and fluid wake in `public/js/` and `public/assets/ascii-still.png` come from [cYoren/asciipaper-engine](https://github.com/cYoren/asciipaper-engine). The fluid field is ported from `asciify-engine` (MIT, © ayangabryl).
-- **Fonts** — Instrument Sans and JetBrains Mono, SIL Open Font License 1.1, via Fontsource.
+- **Monogram**: Gustavo Marcelino's GC mark, traced from the brand image into `public/assets/logo.svg` (one path, 2 subpaths, 66 cubic curves and 6 lines, `fill="currentColor"`, `fill-rule="evenodd"`, `viewBox="0 0 1000 619.76"`). Favicons and the Apple touch icon are the amber monogram on a dark tile; the share images carry it in amber.
+- **ASCII Paper**: the renderer, GLSL and fluid wake in `public/js/` and `public/assets/ascii-still.png` come from [cYoren/asciipaper-engine](https://github.com/cYoren/asciipaper-engine). The fluid field is ported from `asciify-engine` (MIT, © ayangabryl).
+- **Fonts**: Instrument Sans and JetBrains Mono, SIL Open Font License 1.1, via Fontsource.
+- **Portrait and Instagram posts**: Gustavo Marcelino.
+- **Research links**: DOI as listed in the profile README.
 
-MIT © 2026 Gustavo Cesar Marcelino.
+MIT © 2026 Gustavo Marcelino.
