@@ -1,6 +1,7 @@
 // Live ASCII Paper banner (from github.com/cYoren/asciipaper-engine).
-// Runs the same GLSL and fluid wake as tools/wall.html in the profile repo, as an embedded
-// canvas in the hero. Falls back to the recorded still when motion is reduced or WebGL is missing.
+// Runs the same GLSL and fluid wake as tools/wall.html in the profile repo,
+// embedded in the "Também construo" section. Falls back to the recorded still
+// when motion is reduced or WebGL is missing.
 (() => {
   const frame = document.getElementById("ascii-frame");
   const canvas = document.getElementById("ascii-canvas");
@@ -99,12 +100,33 @@ vec4 cell(vec2 uv){
     ).observe(frame);
   }
 
-  // Wait briefly for the glyph font so the atlas is rasterized with JetBrains Mono.
+  // Wait briefly for the glyph font, then start when the frame approaches the viewport.
   const ready = document.fonts && document.fonts.load
     ? Promise.race([
         document.fonts.load('700 12px "JetBrains Mono"').catch(() => null),
         new Promise((resolve) => setTimeout(resolve, 1200)),
       ])
     : Promise.resolve();
-  ready.then(start);
+
+  let launched = false;
+  const launch = () => {
+    if (launched) return;
+    launched = true;
+    ready.then(start);
+  };
+
+  if ("IntersectionObserver" in window) {
+    const launcher = new IntersectionObserver(
+      (entries) => {
+        if (entries.some((entry) => entry.isIntersecting)) {
+          launcher.disconnect();
+          launch();
+        }
+      },
+      { rootMargin: "260px 0px" }
+    );
+    launcher.observe(frame);
+  } else {
+    launch();
+  }
 })();
