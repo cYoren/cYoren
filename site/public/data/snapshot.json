@@ -1,0 +1,2326 @@
+{
+  "user": {
+    "login": "cYoren",
+    "name": "Dr. Gustavo C. Marcelino",
+    "url": "https://github.com/cYoren",
+    "avatar_url": "https://avatars.githubusercontent.com/u/32225578?v=4",
+    "public_repos": 34,
+    "followers": 6,
+    "created_at": "2017-09-23T17:03:37Z"
+  },
+  "repos": [
+    {
+      "name": "datalyst",
+      "fork": false,
+      "description": "Self-hosted symptom, sleep and mood tracker: log in seconds, then run n-of-1 experiments on yourself. Open source, Docker, MCP-ready.",
+      "url": "https://github.com/cYoren/datalyst",
+      "homepage": "https://www.datalyst.one",
+      "language": "TypeScript",
+      "stars": 1,
+      "forks": 0,
+      "pushed_at": "2026-12-15T20:21:46Z"
+    },
+    {
+      "name": "gustavocesarmarcelino.tech",
+      "fork": false,
+      "description": "Personal site — gustavocesarmarcelino.tech",
+      "url": "https://github.com/cYoren/gustavocesarmarcelino.tech",
+      "homepage": "",
+      "language": null,
+      "stars": 0,
+      "forks": 0,
+      "pushed_at": "2026-12-15T20:18:10Z"
+    },
+    {
+      "name": "asciipaper-engine",
+      "fork": false,
+      "description": "Asciipaper engine: the open-source wallpaper engine for Linux, the web and AI agents. Turn one GLSL function into live ASCII wallpapers, page backgrounds, videos and stills.",
+      "url": "https://github.com/cYoren/asciipaper-engine",
+      "homepage": "https://cyoren.github.io/asciipaper/",
+      "language": "C",
+      "stars": 4,
+      "forks": 0,
+      "pushed_at": "2026-12-15T19:18:43Z"
+    },
+    {
+      "name": "asciipaper",
+      "fork": false,
+      "description": "Website for Asciipaper (formerly ASCII Paper), the wallpaper engine for Linux, macOS, Android, Windows and the browser. Served by GitHub Pages.",
+      "url": "https://github.com/cYoren/asciipaper",
+      "homepage": "https://cyoren.github.io/asciipaper/",
+      "language": "HTML",
+      "stars": 0,
+      "forks": 0,
+      "pushed_at": "2026-12-15T19:18:39Z"
+    },
+    {
+      "name": "Puzzlestack",
+      "fork": false,
+      "description": "A deck of one-minute brain puzzles: logic, math, memory, spatial, attention and word games on phones, desktop and the web.",
+      "url": "https://github.com/cYoren/Puzzlestack",
+      "homepage": "https://cyoren.github.io/Puzzlestack/",
+      "language": "Dart",
+      "stars": 1,
+      "forks": 0,
+      "pushed_at": "2026-12-15T19:07:16Z"
+    },
+    {
+      "name": "Aleph",
+      "fork": false,
+      "description": "Hebrew and Greek Bible reader for iOS, Android and macOS: interlinear word lookup, lexicon and morphology, and the whole text offline.",
+      "url": "https://github.com/cYoren/Aleph",
+      "homepage": "https://apps.apple.com/app/id6758858816",
+      "language": "Dart",
+      "stars": 0,
+      "forks": 0,
+      "pushed_at": "2026-12-15T19:07:10Z"
+    },
+    {
+      "name": "speedready",
+      "fork": false,
+      "description": "RSVP and pacer epub reader for language learners: the translation of every unknown word sits above it, pronunciation offline, GTK4 and the web.",
+      "url": "https://github.com/cYoren/speedready",
+      "homepage": "https://speedready.vercel.app",
+      "language": "Python",
+      "stars": 1,
+      "forks": 0,
+      "pushed_at": "2026-12-15T19:06:50Z"
+    },
+    {
+      "name": "apt",
+      "fork": false,
+      "description": "Signed APT repository for cYoren's open-source Linux apps",
+      "url": "https://github.com/cYoren/apt",
+      "homepage": "",
+      "language": null,
+      "stars": 0,
+      "forks": 0,
+      "pushed_at": "2026-12-15T18:57:12Z"
+    },
+    {
+      "name": "dotfiles",
+      "fork": false,
+      "description": "Omarchy and Hyprland on a Dell G15: Lua compositor config, glassy Quickshell bar, plugins built from source, and ASCII Paper as the wallpaper layer.",
+      "url": "https://github.com/cYoren/dotfiles",
+      "homepage": "",
+      "language": "Shell",
+      "stars": 0,
+      "forks": 0,
+      "pushed_at": "2026-12-13T14:36:08Z"
+    },
+    {
+      "name": "opennextjs-aws",
+      "fork": true,
+      "description": "Open-source Next.js adapter for AWS",
+      "url": "https://github.com/cYoren/opennextjs-aws",
+      "homepage": "https://opennext.js.org",
+      "language": null,
+      "stars": 0,
+      "forks": 0,
+      "pushed_at": "2026-12-12T17:31:35Z"
+    },
+    {
+      "name": "omarchy",
+      "fork": true,
+      "description": "Beautiful, Modern & Opinionated Linux",
+      "url": "https://github.com/cYoren/omarchy",
+      "homepage": "https://omarchy.org",
+      "language": null,
+      "stars": 0,
+      "forks": 0,
+      "pushed_at": "2026-12-10T17:34:17Z"
+    },
+    {
+      "name": "usbless-dualboot",
+      "fork": false,
+      "description": "Install Windows beside Linux with no USB stick: the internal SSD is the installer, LUKS and Btrfs shrink safely, the boot menu returns, Secure Boot stays on.",
+      "url": "https://github.com/cYoren/usbless-dualboot",
+      "homepage": "",
+      "language": "PowerShell",
+      "stars": 3,
+      "forks": 1,
+      "pushed_at": "2026-12-09T23:07:40Z"
+    },
+    {
+      "name": "SC-FC_coupling",
+      "fork": false,
+      "description": "How much regional structure-function coupling is real: a synthetic ground-truth benchmark and a preregistered two-dataset test in human connectomics.",
+      "url": "https://github.com/cYoren/SC-FC_coupling",
+      "homepage": "https://osf.io/a5xjc/",
+      "language": "Python",
+      "stars": 1,
+      "forks": 0,
+      "pushed_at": "2026-12-09T23:07:35Z"
+    },
+    {
+      "name": "exoself",
+      "fork": false,
+      "description": "A temperament for software agents: one 32-byte seed drawn once, expanded deterministically into a persona by any conforming implementation.",
+      "url": "https://github.com/cYoren/exoself",
+      "homepage": "https://cyoren.github.io/exoself/",
+      "language": "Python",
+      "stars": 0,
+      "forks": 0,
+      "pushed_at": "2026-12-09T23:06:47Z"
+    },
+    {
+      "name": "awesome",
+      "fork": true,
+      "description": "😎 Awesome lists about all kinds of interesting topics",
+      "url": "https://github.com/cYoren/awesome",
+      "homepage": "",
+      "language": null,
+      "stars": 0,
+      "forks": 0,
+      "pushed_at": "2026-12-06T13:32:15Z"
+    },
+    {
+      "name": "awesome-hands-on-neuroscience",
+      "fork": false,
+      "description": "Hands-on computational neuroscience: runnable notebooks from spiking neurons to whole-brain imaging, plus the resources that teach them.",
+      "url": "https://github.com/cYoren/awesome-hands-on-neuroscience",
+      "homepage": "",
+      "language": "Jupyter Notebook",
+      "stars": 6,
+      "forks": 3,
+      "pushed_at": "2026-12-06T13:31:58Z"
+    },
+    {
+      "name": "opencode",
+      "fork": true,
+      "description": "The open source coding agent.",
+      "url": "https://github.com/cYoren/opencode",
+      "homepage": "https://opencode.ai",
+      "language": null,
+      "stars": 0,
+      "forks": 0,
+      "pushed_at": "2026-12-05T13:38:37Z"
+    },
+    {
+      "name": "licitacoes-mcp",
+      "fork": false,
+      "description": "Read-only MCP server for Brazilian public procurement: find a tender, read its details and compare prices from PNCP and Compras.gov.br open data.",
+      "url": "https://github.com/cYoren/licitacoes-mcp",
+      "homepage": "",
+      "language": "Python",
+      "stars": 1,
+      "forks": 0,
+      "pushed_at": "2026-11-25T20:56:44Z"
+    },
+    {
+      "name": "cYoren",
+      "fork": false,
+      "description": "Physician in Brazil. I build clinical software, a self-hosted symptom tracker, and a GPU engine that renders shaders as ASCII.",
+      "url": "https://github.com/cYoren/cYoren",
+      "homepage": "",
+      "language": "JavaScript",
+      "stars": 0,
+      "forks": 0,
+      "pushed_at": "2026-11-25T20:22:43Z"
+    },
+    {
+      "name": "hermes-agent",
+      "fork": true,
+      "description": "The agent that grows with you",
+      "url": "https://github.com/cYoren/hermes-agent",
+      "homepage": "https://hermes-agent.nousresearch.com",
+      "language": "Python",
+      "stars": 0,
+      "forks": 0,
+      "pushed_at": "2026-11-21T20:34:17Z"
+    },
+    {
+      "name": "react-pdf",
+      "fork": true,
+      "description": "📄  Create PDF files using React",
+      "url": "https://github.com/cYoren/react-pdf",
+      "homepage": "https://react-pdf.org",
+      "language": null,
+      "stars": 0,
+      "forks": 0,
+      "pushed_at": "2026-11-21T13:36:57Z"
+    },
+    {
+      "name": "awesome-mcp-servers",
+      "fork": true,
+      "description": "A collection of MCP servers.",
+      "url": "https://github.com/cYoren/awesome-mcp-servers",
+      "homepage": "https://glama.ai/mcp/servers",
+      "language": null,
+      "stars": 0,
+      "forks": 0,
+      "pushed_at": "2026-11-17T04:09:53Z"
+    },
+    {
+      "name": "speedready-packs",
+      "fork": false,
+      "description": "Word-by-word dictionaries for the Speedready reader (10 languages, every pair)",
+      "url": "https://github.com/cYoren/speedready-packs",
+      "homepage": "",
+      "language": null,
+      "stars": 0,
+      "forks": 0,
+      "pushed_at": "2026-11-10T23:45:50Z"
+    },
+    {
+      "name": "img-licensing-exams-2027",
+      "fork": false,
+      "description": "Medical licensing exams for international doctors in 2027: PLAB, AMC, NAC, MCCQE, Kenntnisprüfung, EVC, SSM",
+      "url": "https://github.com/cYoren/img-licensing-exams-2027",
+      "homepage": "https://medhub.one/practice",
+      "language": null,
+      "stars": 1,
+      "forks": 0,
+      "pushed_at": "2026-10-30T14:34:27Z"
+    },
+    {
+      "name": "awesome-ricing",
+      "fork": true,
+      "description": "A curated list of awesome tools and technology to help you out with ricing on linux",
+      "url": "https://github.com/cYoren/awesome-ricing",
+      "homepage": "",
+      "language": null,
+      "stars": 0,
+      "forks": 0,
+      "pushed_at": "2026-10-06T21:34:01Z"
+    },
+    {
+      "name": "awesome-creative-coding",
+      "fork": true,
+      "description": "Creative Coding: Generative Art, Data visualization, Interaction Design, Resources.",
+      "url": "https://github.com/cYoren/awesome-creative-coding",
+      "homepage": "",
+      "language": null,
+      "stars": 0,
+      "forks": 0,
+      "pushed_at": "2026-10-06T21:33:56Z"
+    },
+    {
+      "name": "awesome-wayland",
+      "fork": true,
+      "description": "A curated list of Wayland resources",
+      "url": "https://github.com/cYoren/awesome-wayland",
+      "homepage": "",
+      "language": null,
+      "stars": 0,
+      "forks": 0,
+      "pushed_at": "2026-10-06T21:31:52Z"
+    },
+    {
+      "name": "awesome-hyprland",
+      "fork": true,
+      "description": "Awesome list for Hyprland [maintainer=@yavko]",
+      "url": "https://github.com/cYoren/awesome-hyprland",
+      "homepage": "",
+      "language": null,
+      "stars": 0,
+      "forks": 0,
+      "pushed_at": "2026-10-06T21:31:48Z"
+    },
+    {
+      "name": "CLI-Anything",
+      "fork": true,
+      "description": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
+      "url": "https://github.com/cYoren/CLI-Anything",
+      "homepage": "https://clianything.cc/",
+      "language": null,
+      "stars": 0,
+      "forks": 0,
+      "pushed_at": "2026-09-26T10:07:26Z"
+    },
+    {
+      "name": "flathub",
+      "fork": true,
+      "description": "Issue tracker and new submissions",
+      "url": "https://github.com/cYoren/flathub",
+      "homepage": "https://docs.flathub.org/docs/for-app-authors/submission",
+      "language": null,
+      "stars": 0,
+      "forks": 0,
+      "pushed_at": "2026-09-23T13:11:25Z"
+    },
+    {
+      "name": "muse-neurofeedback-releases",
+      "fork": false,
+      "description": "Downloadable installers for Muse Neurofeedback (Muse Control Center). Source code lives in the private cYoren/muse-neurofeedback repo.",
+      "url": "https://github.com/cYoren/muse-neurofeedback-releases",
+      "homepage": "",
+      "language": null,
+      "stars": 0,
+      "forks": 0,
+      "pushed_at": "2026-08-01T04:29:15Z"
+    },
+    {
+      "name": "pygc-studio",
+      "fork": false,
+      "description": "pygc-studio - Neuro project",
+      "url": "https://github.com/cYoren/pygc-studio",
+      "homepage": "",
+      "language": "Python",
+      "stars": 1,
+      "forks": 0,
+      "pushed_at": "2026-03-28T13:54:27Z"
+    },
+    {
+      "name": "hpc-sweep-manager",
+      "fork": false,
+      "description": "HPC Sweep Manager - Neuro project",
+      "url": "https://github.com/cYoren/hpc-sweep-manager",
+      "homepage": "",
+      "language": "Python",
+      "stars": 0,
+      "forks": 0,
+      "pushed_at": "2026-03-28T13:54:26Z"
+    },
+    {
+      "name": "Dichotic-audio",
+      "fork": false,
+      "description": "Browser trainer for dichotic listening: a different track in each ear, masking noise and difficulty presets, every sample processed on your device.",
+      "url": "https://github.com/cYoren/Dichotic-audio",
+      "homepage": "",
+      "language": "TypeScript",
+      "stars": 0,
+      "forks": 0,
+      "pushed_at": "2025-11-20T23:34:45Z"
+    }
+  ],
+  "events": [
+    {
+      "repo": "gustavocesarmarcelino.tech",
+      "at": "2026-12-15T20:18:12Z",
+      "url": "https://github.com/cYoren/gustavocesarmarcelino.tech",
+      "type": "pr",
+      "action": "opened",
+      "number": 1
+    },
+    {
+      "repo": "datalyst",
+      "at": "2026-12-15T19:42:51Z",
+      "url": "https://github.com/cYoren/datalyst",
+      "type": "pr",
+      "action": "merged",
+      "number": 9
+    },
+    {
+      "repo": "asciipaper-engine",
+      "at": "2026-12-15T19:18:43Z",
+      "url": "https://github.com/cYoren/asciipaper-engine",
+      "type": "pr",
+      "action": "merged",
+      "number": 13
+    },
+    {
+      "repo": "asciipaper",
+      "at": "2026-12-15T19:18:40Z",
+      "url": "https://github.com/cYoren/asciipaper",
+      "type": "pr",
+      "action": "merged",
+      "number": 7
+    },
+    {
+      "repo": "Puzzlestack",
+      "at": "2026-12-15T19:07:18Z",
+      "url": "https://github.com/cYoren/Puzzlestack",
+      "type": "pr",
+      "action": "opened",
+      "number": 102
+    },
+    {
+      "repo": "Aleph",
+      "at": "2026-12-15T19:07:12Z",
+      "url": "https://github.com/cYoren/Aleph",
+      "type": "pr",
+      "action": "opened",
+      "number": 54
+    },
+    {
+      "repo": "speedready",
+      "at": "2026-12-15T19:06:52Z",
+      "url": "https://github.com/cYoren/speedready",
+      "type": "pr",
+      "action": "opened",
+      "number": 29
+    },
+    {
+      "repo": "asciipaper-engine",
+      "at": "2026-12-15T18:55:27Z",
+      "url": "https://github.com/cYoren/asciipaper-engine",
+      "type": "pr",
+      "action": "opened",
+      "number": 13
+    },
+    {
+      "repo": "asciipaper",
+      "at": "2026-12-15T18:54:29Z",
+      "url": "https://github.com/cYoren/asciipaper",
+      "type": "pr",
+      "action": "opened",
+      "number": 7
+    },
+    {
+      "repo": "datalyst",
+      "at": "2026-12-15T07:42:25Z",
+      "url": "https://github.com/cYoren/datalyst",
+      "type": "pr",
+      "action": "opened",
+      "number": 9
+    },
+    {
+      "repo": "speedready",
+      "at": "2026-12-13T20:20:57Z",
+      "url": "https://github.com/cYoren/speedready",
+      "type": "push",
+      "ref": "master",
+      "commits": 0
+    },
+    {
+      "repo": "dotfiles",
+      "at": "2026-12-13T14:36:08Z",
+      "url": "https://github.com/cYoren/dotfiles",
+      "type": "push",
+      "ref": "main",
+      "commits": 0
+    }
+  ],
+  "contributions": {
+    "total": 13601,
+    "days": [
+      [
+        "2025-12-14",
+        0,
+        0
+      ],
+      [
+        "2025-12-15",
+        5,
+        1
+      ],
+      [
+        "2025-12-16",
+        1,
+        1
+      ],
+      [
+        "2025-12-17",
+        4,
+        1
+      ],
+      [
+        "2025-12-18",
+        4,
+        1
+      ],
+      [
+        "2025-12-19",
+        1,
+        1
+      ],
+      [
+        "2025-12-20",
+        1,
+        1
+      ],
+      [
+        "2025-12-21",
+        1,
+        1
+      ],
+      [
+        "2025-12-22",
+        3,
+        1
+      ],
+      [
+        "2025-12-23",
+        3,
+        1
+      ],
+      [
+        "2025-12-24",
+        2,
+        1
+      ],
+      [
+        "2025-12-25",
+        6,
+        1
+      ],
+      [
+        "2025-12-26",
+        4,
+        1
+      ],
+      [
+        "2025-12-27",
+        2,
+        1
+      ],
+      [
+        "2025-12-28",
+        9,
+        1
+      ],
+      [
+        "2025-12-29",
+        3,
+        1
+      ],
+      [
+        "2025-12-30",
+        2,
+        1
+      ],
+      [
+        "2025-12-31",
+        5,
+        1
+      ],
+      [
+        "2026-01-01",
+        0,
+        0
+      ],
+      [
+        "2026-01-02",
+        1,
+        1
+      ],
+      [
+        "2026-01-03",
+        1,
+        1
+      ],
+      [
+        "2026-01-04",
+        1,
+        1
+      ],
+      [
+        "2026-01-05",
+        6,
+        1
+      ],
+      [
+        "2026-01-06",
+        0,
+        0
+      ],
+      [
+        "2026-01-07",
+        1,
+        1
+      ],
+      [
+        "2026-01-08",
+        1,
+        1
+      ],
+      [
+        "2026-01-09",
+        0,
+        0
+      ],
+      [
+        "2026-01-10",
+        8,
+        1
+      ],
+      [
+        "2026-01-11",
+        12,
+        1
+      ],
+      [
+        "2026-01-12",
+        4,
+        1
+      ],
+      [
+        "2026-01-13",
+        4,
+        1
+      ],
+      [
+        "2026-01-14",
+        0,
+        0
+      ],
+      [
+        "2026-01-15",
+        3,
+        1
+      ],
+      [
+        "2026-01-16",
+        0,
+        0
+      ],
+      [
+        "2026-01-17",
+        0,
+        0
+      ],
+      [
+        "2026-01-18",
+        0,
+        0
+      ],
+      [
+        "2026-01-19",
+        1,
+        1
+      ],
+      [
+        "2026-01-20",
+        5,
+        1
+      ],
+      [
+        "2026-01-21",
+        0,
+        0
+      ],
+      [
+        "2026-01-22",
+        6,
+        1
+      ],
+      [
+        "2026-01-23",
+        8,
+        1
+      ],
+      [
+        "2026-01-24",
+        0,
+        0
+      ],
+      [
+        "2026-01-25",
+        1,
+        1
+      ],
+      [
+        "2026-01-26",
+        1,
+        1
+      ],
+      [
+        "2026-01-27",
+        0,
+        0
+      ],
+      [
+        "2026-01-28",
+        1,
+        1
+      ],
+      [
+        "2026-01-29",
+        0,
+        0
+      ],
+      [
+        "2026-01-30",
+        1,
+        1
+      ],
+      [
+        "2026-01-31",
+        0,
+        0
+      ],
+      [
+        "2026-02-01",
+        0,
+        0
+      ],
+      [
+        "2026-02-02",
+        4,
+        1
+      ],
+      [
+        "2026-02-03",
+        5,
+        1
+      ],
+      [
+        "2026-02-04",
+        1,
+        1
+      ],
+      [
+        "2026-02-05",
+        5,
+        1
+      ],
+      [
+        "2026-02-06",
+        3,
+        1
+      ],
+      [
+        "2026-02-07",
+        0,
+        0
+      ],
+      [
+        "2026-02-08",
+        0,
+        0
+      ],
+      [
+        "2026-02-09",
+        0,
+        0
+      ],
+      [
+        "2026-02-10",
+        0,
+        0
+      ],
+      [
+        "2026-02-11",
+        0,
+        0
+      ],
+      [
+        "2026-02-12",
+        0,
+        0
+      ],
+      [
+        "2026-02-13",
+        0,
+        0
+      ],
+      [
+        "2026-02-14",
+        0,
+        0
+      ],
+      [
+        "2026-02-15",
+        0,
+        0
+      ],
+      [
+        "2026-02-16",
+        9,
+        1
+      ],
+      [
+        "2026-02-17",
+        4,
+        1
+      ],
+      [
+        "2026-02-18",
+        0,
+        0
+      ],
+      [
+        "2026-02-19",
+        2,
+        1
+      ],
+      [
+        "2026-02-20",
+        2,
+        1
+      ],
+      [
+        "2026-02-21",
+        0,
+        0
+      ],
+      [
+        "2026-02-22",
+        0,
+        0
+      ],
+      [
+        "2026-02-23",
+        0,
+        0
+      ],
+      [
+        "2026-02-24",
+        0,
+        0
+      ],
+      [
+        "2026-02-25",
+        0,
+        0
+      ],
+      [
+        "2026-02-26",
+        0,
+        0
+      ],
+      [
+        "2026-02-27",
+        2,
+        1
+      ],
+      [
+        "2026-02-28",
+        9,
+        1
+      ],
+      [
+        "2026-03-01",
+        20,
+        1
+      ],
+      [
+        "2026-03-02",
+        2,
+        1
+      ],
+      [
+        "2026-03-03",
+        3,
+        1
+      ],
+      [
+        "2026-03-04",
+        8,
+        1
+      ],
+      [
+        "2026-03-05",
+        8,
+        1
+      ],
+      [
+        "2026-03-06",
+        1,
+        1
+      ],
+      [
+        "2026-03-07",
+        1,
+        1
+      ],
+      [
+        "2026-03-08",
+        5,
+        1
+      ],
+      [
+        "2026-03-09",
+        15,
+        1
+      ],
+      [
+        "2026-03-10",
+        17,
+        1
+      ],
+      [
+        "2026-03-11",
+        16,
+        1
+      ],
+      [
+        "2026-03-12",
+        11,
+        1
+      ],
+      [
+        "2026-03-13",
+        7,
+        1
+      ],
+      [
+        "2026-03-14",
+        0,
+        0
+      ],
+      [
+        "2026-03-15",
+        0,
+        0
+      ],
+      [
+        "2026-03-16",
+        0,
+        0
+      ],
+      [
+        "2026-03-17",
+        0,
+        0
+      ],
+      [
+        "2026-03-18",
+        0,
+        0
+      ],
+      [
+        "2026-03-19",
+        0,
+        0
+      ],
+      [
+        "2026-03-20",
+        0,
+        0
+      ],
+      [
+        "2026-03-21",
+        7,
+        1
+      ],
+      [
+        "2026-03-22",
+        2,
+        1
+      ],
+      [
+        "2026-03-23",
+        0,
+        0
+      ],
+      [
+        "2026-03-24",
+        0,
+        0
+      ],
+      [
+        "2026-03-25",
+        0,
+        0
+      ],
+      [
+        "2026-03-26",
+        0,
+        0
+      ],
+      [
+        "2026-03-27",
+        0,
+        0
+      ],
+      [
+        "2026-03-28",
+        16,
+        1
+      ],
+      [
+        "2026-03-29",
+        4,
+        1
+      ],
+      [
+        "2026-03-30",
+        0,
+        0
+      ],
+      [
+        "2026-03-31",
+        0,
+        0
+      ],
+      [
+        "2026-04-01",
+        0,
+        0
+      ],
+      [
+        "2026-04-02",
+        0,
+        0
+      ],
+      [
+        "2026-04-03",
+        0,
+        0
+      ],
+      [
+        "2026-04-04",
+        0,
+        0
+      ],
+      [
+        "2026-04-05",
+        4,
+        1
+      ],
+      [
+        "2026-04-06",
+        0,
+        0
+      ],
+      [
+        "2026-04-07",
+        0,
+        0
+      ],
+      [
+        "2026-04-08",
+        0,
+        0
+      ],
+      [
+        "2026-04-09",
+        0,
+        0
+      ],
+      [
+        "2026-04-10",
+        0,
+        0
+      ],
+      [
+        "2026-04-11",
+        1,
+        1
+      ],
+      [
+        "2026-04-12",
+        0,
+        0
+      ],
+      [
+        "2026-04-13",
+        0,
+        0
+      ],
+      [
+        "2026-04-14",
+        0,
+        0
+      ],
+      [
+        "2026-04-15",
+        0,
+        0
+      ],
+      [
+        "2026-04-16",
+        0,
+        0
+      ],
+      [
+        "2026-04-17",
+        0,
+        0
+      ],
+      [
+        "2026-04-18",
+        0,
+        0
+      ],
+      [
+        "2026-04-19",
+        0,
+        0
+      ],
+      [
+        "2026-04-20",
+        0,
+        0
+      ],
+      [
+        "2026-04-21",
+        0,
+        0
+      ],
+      [
+        "2026-04-22",
+        0,
+        0
+      ],
+      [
+        "2026-04-23",
+        0,
+        0
+      ],
+      [
+        "2026-04-24",
+        0,
+        0
+      ],
+      [
+        "2026-04-25",
+        0,
+        0
+      ],
+      [
+        "2026-04-26",
+        0,
+        0
+      ],
+      [
+        "2026-04-27",
+        0,
+        0
+      ],
+      [
+        "2026-04-28",
+        0,
+        0
+      ],
+      [
+        "2026-04-29",
+        0,
+        0
+      ],
+      [
+        "2026-04-30",
+        0,
+        0
+      ],
+      [
+        "2026-05-01",
+        0,
+        0
+      ],
+      [
+        "2026-05-02",
+        5,
+        1
+      ],
+      [
+        "2026-05-03",
+        0,
+        0
+      ],
+      [
+        "2026-05-04",
+        0,
+        0
+      ],
+      [
+        "2026-05-05",
+        0,
+        0
+      ],
+      [
+        "2026-05-06",
+        0,
+        0
+      ],
+      [
+        "2026-05-07",
+        0,
+        0
+      ],
+      [
+        "2026-05-08",
+        0,
+        0
+      ],
+      [
+        "2026-05-09",
+        0,
+        0
+      ],
+      [
+        "2026-05-10",
+        0,
+        0
+      ],
+      [
+        "2026-05-11",
+        0,
+        0
+      ],
+      [
+        "2026-05-12",
+        0,
+        0
+      ],
+      [
+        "2026-05-13",
+        0,
+        0
+      ],
+      [
+        "2026-05-14",
+        0,
+        0
+      ],
+      [
+        "2026-05-15",
+        0,
+        0
+      ],
+      [
+        "2026-05-16",
+        0,
+        0
+      ],
+      [
+        "2026-05-17",
+        0,
+        0
+      ],
+      [
+        "2026-05-18",
+        0,
+        0
+      ],
+      [
+        "2026-05-19",
+        0,
+        0
+      ],
+      [
+        "2026-05-20",
+        0,
+        0
+      ],
+      [
+        "2026-05-21",
+        0,
+        0
+      ],
+      [
+        "2026-05-22",
+        0,
+        0
+      ],
+      [
+        "2026-05-23",
+        0,
+        0
+      ],
+      [
+        "2026-05-24",
+        11,
+        1
+      ],
+      [
+        "2026-05-25",
+        2,
+        1
+      ],
+      [
+        "2026-05-26",
+        6,
+        1
+      ],
+      [
+        "2026-05-27",
+        26,
+        1
+      ],
+      [
+        "2026-05-28",
+        127,
+        1
+      ],
+      [
+        "2026-05-29",
+        64,
+        1
+      ],
+      [
+        "2026-05-30",
+        33,
+        1
+      ],
+      [
+        "2026-05-31",
+        14,
+        1
+      ],
+      [
+        "2026-06-01",
+        8,
+        1
+      ],
+      [
+        "2026-06-02",
+        4,
+        1
+      ],
+      [
+        "2026-06-03",
+        17,
+        1
+      ],
+      [
+        "2026-06-04",
+        3,
+        1
+      ],
+      [
+        "2026-06-05",
+        6,
+        1
+      ],
+      [
+        "2026-06-06",
+        0,
+        0
+      ],
+      [
+        "2026-06-07",
+        1,
+        1
+      ],
+      [
+        "2026-06-08",
+        8,
+        1
+      ],
+      [
+        "2026-06-09",
+        0,
+        0
+      ],
+      [
+        "2026-06-10",
+        7,
+        1
+      ],
+      [
+        "2026-06-11",
+        0,
+        0
+      ],
+      [
+        "2026-06-12",
+        1,
+        1
+      ],
+      [
+        "2026-06-13",
+        0,
+        0
+      ],
+      [
+        "2026-06-14",
+        0,
+        0
+      ],
+      [
+        "2026-06-15",
+        0,
+        0
+      ],
+      [
+        "2026-06-16",
+        0,
+        0
+      ],
+      [
+        "2026-06-17",
+        2,
+        1
+      ],
+      [
+        "2026-06-18",
+        0,
+        0
+      ],
+      [
+        "2026-06-19",
+        0,
+        0
+      ],
+      [
+        "2026-06-20",
+        0,
+        0
+      ],
+      [
+        "2026-06-21",
+        5,
+        1
+      ],
+      [
+        "2026-06-22",
+        2,
+        1
+      ],
+      [
+        "2026-06-23",
+        2,
+        1
+      ],
+      [
+        "2026-06-24",
+        0,
+        0
+      ],
+      [
+        "2026-06-25",
+        0,
+        0
+      ],
+      [
+        "2026-06-26",
+        0,
+        0
+      ],
+      [
+        "2026-06-27",
+        1,
+        1
+      ],
+      [
+        "2026-06-28",
+        1,
+        1
+      ],
+      [
+        "2026-06-29",
+        0,
+        0
+      ],
+      [
+        "2026-06-30",
+        0,
+        0
+      ],
+      [
+        "2026-07-01",
+        0,
+        0
+      ],
+      [
+        "2026-07-02",
+        26,
+        1
+      ],
+      [
+        "2026-07-03",
+        17,
+        1
+      ],
+      [
+        "2026-07-04",
+        1,
+        1
+      ],
+      [
+        "2026-07-05",
+        35,
+        1
+      ],
+      [
+        "2026-07-06",
+        24,
+        1
+      ],
+      [
+        "2026-07-07",
+        23,
+        1
+      ],
+      [
+        "2026-07-08",
+        142,
+        1
+      ],
+      [
+        "2026-07-09",
+        24,
+        1
+      ],
+      [
+        "2026-07-10",
+        50,
+        1
+      ],
+      [
+        "2026-07-11",
+        48,
+        1
+      ],
+      [
+        "2026-07-12",
+        15,
+        1
+      ],
+      [
+        "2026-07-13",
+        7,
+        1
+      ],
+      [
+        "2026-07-14",
+        0,
+        0
+      ],
+      [
+        "2026-07-15",
+        0,
+        0
+      ],
+      [
+        "2026-07-16",
+        0,
+        0
+      ],
+      [
+        "2026-07-17",
+        7,
+        1
+      ],
+      [
+        "2026-07-18",
+        0,
+        0
+      ],
+      [
+        "2026-07-19",
+        0,
+        0
+      ],
+      [
+        "2026-07-20",
+        11,
+        1
+      ],
+      [
+        "2026-07-21",
+        19,
+        1
+      ],
+      [
+        "2026-07-22",
+        3,
+        1
+      ],
+      [
+        "2026-07-23",
+        59,
+        1
+      ],
+      [
+        "2026-07-24",
+        31,
+        1
+      ],
+      [
+        "2026-07-25",
+        68,
+        1
+      ],
+      [
+        "2026-07-26",
+        56,
+        1
+      ],
+      [
+        "2026-07-27",
+        25,
+        1
+      ],
+      [
+        "2026-07-28",
+        157,
+        1
+      ],
+      [
+        "2026-07-29",
+        70,
+        1
+      ],
+      [
+        "2026-07-30",
+        72,
+        1
+      ],
+      [
+        "2026-07-31",
+        19,
+        1
+      ],
+      [
+        "2026-08-01",
+        8,
+        1
+      ],
+      [
+        "2026-08-02",
+        0,
+        0
+      ],
+      [
+        "2026-08-03",
+        61,
+        1
+      ],
+      [
+        "2026-08-04",
+        104,
+        1
+      ],
+      [
+        "2026-08-05",
+        88,
+        1
+      ],
+      [
+        "2026-08-06",
+        78,
+        1
+      ],
+      [
+        "2026-08-07",
+        28,
+        1
+      ],
+      [
+        "2026-08-08",
+        77,
+        1
+      ],
+      [
+        "2026-08-09",
+        46,
+        1
+      ],
+      [
+        "2026-08-10",
+        24,
+        1
+      ],
+      [
+        "2026-08-11",
+        72,
+        1
+      ],
+      [
+        "2026-08-12",
+        4,
+        1
+      ],
+      [
+        "2026-08-13",
+        22,
+        1
+      ],
+      [
+        "2026-08-14",
+        47,
+        1
+      ],
+      [
+        "2026-08-15",
+        44,
+        1
+      ],
+      [
+        "2026-08-16",
+        43,
+        1
+      ],
+      [
+        "2026-08-17",
+        22,
+        1
+      ],
+      [
+        "2026-08-18",
+        66,
+        1
+      ],
+      [
+        "2026-08-19",
+        239,
+        2
+      ],
+      [
+        "2026-08-20",
+        61,
+        1
+      ],
+      [
+        "2026-08-21",
+        45,
+        1
+      ],
+      [
+        "2026-08-22",
+        0,
+        0
+      ],
+      [
+        "2026-08-23",
+        6,
+        1
+      ],
+      [
+        "2026-08-24",
+        0,
+        0
+      ],
+      [
+        "2026-08-25",
+        10,
+        1
+      ],
+      [
+        "2026-08-26",
+        50,
+        1
+      ],
+      [
+        "2026-08-27",
+        127,
+        1
+      ],
+      [
+        "2026-08-28",
+        99,
+        1
+      ],
+      [
+        "2026-08-29",
+        36,
+        1
+      ],
+      [
+        "2026-08-30",
+        60,
+        1
+      ],
+      [
+        "2026-08-31",
+        41,
+        1
+      ],
+      [
+        "2026-09-01",
+        55,
+        1
+      ],
+      [
+        "2026-09-02",
+        0,
+        0
+      ],
+      [
+        "2026-09-03",
+        45,
+        1
+      ],
+      [
+        "2026-09-04",
+        85,
+        1
+      ],
+      [
+        "2026-09-05",
+        55,
+        1
+      ],
+      [
+        "2026-09-06",
+        45,
+        1
+      ],
+      [
+        "2026-09-07",
+        55,
+        1
+      ],
+      [
+        "2026-09-08",
+        9,
+        1
+      ],
+      [
+        "2026-09-09",
+        51,
+        1
+      ],
+      [
+        "2026-09-10",
+        72,
+        1
+      ],
+      [
+        "2026-09-11",
+        37,
+        1
+      ],
+      [
+        "2026-09-12",
+        96,
+        1
+      ],
+      [
+        "2026-09-13",
+        41,
+        1
+      ],
+      [
+        "2026-09-14",
+        65,
+        1
+      ],
+      [
+        "2026-09-15",
+        150,
+        1
+      ],
+      [
+        "2026-09-16",
+        12,
+        1
+      ],
+      [
+        "2026-09-17",
+        93,
+        1
+      ],
+      [
+        "2026-09-18",
+        284,
+        2
+      ],
+      [
+        "2026-09-19",
+        0,
+        0
+      ],
+      [
+        "2026-09-20",
+        0,
+        0
+      ],
+      [
+        "2026-09-21",
+        15,
+        1
+      ],
+      [
+        "2026-09-22",
+        46,
+        1
+      ],
+      [
+        "2026-09-23",
+        68,
+        1
+      ],
+      [
+        "2026-09-24",
+        70,
+        1
+      ],
+      [
+        "2026-09-25",
+        33,
+        1
+      ],
+      [
+        "2026-09-26",
+        18,
+        1
+      ],
+      [
+        "2026-09-27",
+        0,
+        0
+      ],
+      [
+        "2026-09-28",
+        52,
+        1
+      ],
+      [
+        "2026-09-29",
+        24,
+        1
+      ],
+      [
+        "2026-09-30",
+        40,
+        1
+      ],
+      [
+        "2026-10-01",
+        39,
+        1
+      ],
+      [
+        "2026-10-02",
+        134,
+        1
+      ],
+      [
+        "2026-10-03",
+        139,
+        1
+      ],
+      [
+        "2026-10-04",
+        190,
+        2
+      ],
+      [
+        "2026-10-05",
+        313,
+        2
+      ],
+      [
+        "2026-10-06",
+        94,
+        1
+      ],
+      [
+        "2026-10-07",
+        52,
+        1
+      ],
+      [
+        "2026-10-08",
+        27,
+        1
+      ],
+      [
+        "2026-10-09",
+        95,
+        1
+      ],
+      [
+        "2026-10-10",
+        46,
+        1
+      ],
+      [
+        "2026-10-11",
+        96,
+        1
+      ],
+      [
+        "2026-10-12",
+        0,
+        0
+      ],
+      [
+        "2026-10-13",
+        16,
+        1
+      ],
+      [
+        "2026-10-14",
+        18,
+        1
+      ],
+      [
+        "2026-10-15",
+        2,
+        1
+      ],
+      [
+        "2026-10-16",
+        124,
+        1
+      ],
+      [
+        "2026-10-17",
+        121,
+        1
+      ],
+      [
+        "2026-10-18",
+        35,
+        1
+      ],
+      [
+        "2026-10-19",
+        43,
+        1
+      ],
+      [
+        "2026-10-20",
+        6,
+        1
+      ],
+      [
+        "2026-10-21",
+        16,
+        1
+      ],
+      [
+        "2026-10-22",
+        30,
+        1
+      ],
+      [
+        "2026-10-23",
+        47,
+        1
+      ],
+      [
+        "2026-10-24",
+        6,
+        1
+      ],
+      [
+        "2026-10-25",
+        38,
+        1
+      ],
+      [
+        "2026-10-26",
+        7,
+        1
+      ],
+      [
+        "2026-10-27",
+        0,
+        0
+      ],
+      [
+        "2026-10-28",
+        21,
+        1
+      ],
+      [
+        "2026-10-29",
+        20,
+        1
+      ],
+      [
+        "2026-10-30",
+        74,
+        1
+      ],
+      [
+        "2026-10-31",
+        64,
+        1
+      ],
+      [
+        "2026-11-01",
+        78,
+        1
+      ],
+      [
+        "2026-11-02",
+        51,
+        1
+      ],
+      [
+        "2026-11-03",
+        21,
+        1
+      ],
+      [
+        "2026-11-04",
+        68,
+        1
+      ],
+      [
+        "2026-11-05",
+        38,
+        1
+      ],
+      [
+        "2026-11-06",
+        38,
+        1
+      ],
+      [
+        "2026-11-07",
+        118,
+        1
+      ],
+      [
+        "2026-11-08",
+        228,
+        2
+      ],
+      [
+        "2026-11-09",
+        268,
+        2
+      ],
+      [
+        "2026-11-10",
+        408,
+        3
+      ],
+      [
+        "2026-11-11",
+        364,
+        2
+      ],
+      [
+        "2026-11-12",
+        119,
+        1
+      ],
+      [
+        "2026-11-13",
+        313,
+        2
+      ],
+      [
+        "2026-11-14",
+        247,
+        2
+      ],
+      [
+        "2026-11-15",
+        109,
+        1
+      ],
+      [
+        "2026-11-16",
+        239,
+        2
+      ],
+      [
+        "2026-11-17",
+        191,
+        2
+      ],
+      [
+        "2026-11-18",
+        61,
+        1
+      ],
+      [
+        "2026-11-19",
+        66,
+        1
+      ],
+      [
+        "2026-11-20",
+        36,
+        1
+      ],
+      [
+        "2026-11-21",
+        50,
+        1
+      ],
+      [
+        "2026-11-22",
+        127,
+        1
+      ],
+      [
+        "2026-11-23",
+        730,
+        4
+      ],
+      [
+        "2026-11-24",
+        131,
+        1
+      ],
+      [
+        "2026-11-25",
+        116,
+        1
+      ],
+      [
+        "2026-11-26",
+        102,
+        1
+      ],
+      [
+        "2026-11-27",
+        164,
+        1
+      ],
+      [
+        "2026-11-28",
+        179,
+        1
+      ],
+      [
+        "2026-11-29",
+        170,
+        1
+      ],
+      [
+        "2026-11-30",
+        50,
+        1
+      ],
+      [
+        "2026-12-01",
+        94,
+        1
+      ],
+      [
+        "2026-12-02",
+        134,
+        1
+      ],
+      [
+        "2026-12-03",
+        192,
+        2
+      ],
+      [
+        "2026-12-04",
+        59,
+        1
+      ],
+      [
+        "2026-12-05",
+        54,
+        1
+      ],
+      [
+        "2026-12-06",
+        28,
+        1
+      ],
+      [
+        "2026-12-07",
+        102,
+        1
+      ],
+      [
+        "2026-12-08",
+        65,
+        1
+      ],
+      [
+        "2026-12-09",
+        285,
+        2
+      ],
+      [
+        "2026-12-10",
+        240,
+        2
+      ],
+      [
+        "2026-12-11",
+        211,
+        2
+      ],
+      [
+        "2026-12-12",
+        176,
+        1
+      ],
+      [
+        "2026-12-13",
+        140,
+        1
+      ],
+      [
+        "2026-12-14",
+        35,
+        1
+      ],
+      [
+        "2026-12-15",
+        88,
+        1
+      ]
+    ]
+  },
+  "fetched_at": "2026-12-15T20:36:53.574Z"
+}

@@ -1,0 +1,36 @@
+# Gustavo Marcelino
+
+> Physician in Brazil, moving to Niedersachsen for neurology. Writes software for a shift: clinical tools, open-source projects, research code and the ASCII Paper wallpaper engine.
+
+Canonical: https://gustavocesarmarcelino.tech/
+GitHub: https://github.com/cYoren
+Email: gustavo.cesar.marcelino4@gmail.com
+
+## Now
+
+Updated 15 December 2026. Building Aleph, Puzzlestack, Datalyst and the ASCII Paper engine.
+
+- Aleph — original-language Bible reader for iOS, Android and macOS, offline, with Hebrew and Greek text, lexicon and morphology. https://github.com/cYoren/Aleph
+- Datalyst — self-hosted symptom, sleep, mood, habit and money tracker with n-of-1 experiments, randomized schedules and power analysis. https://github.com/cYoren/datalyst
+- Puzzlestack — one-minute logic, math, memory, spatial, attention and word puzzles in Flutter. https://github.com/cYoren/Puzzlestack
+- ASCII Paper — a Wayland live wallpaper engine in C and the same GLSL shaders in WebGL; one cell() call rendered once per character. https://github.com/cYoren/asciipaper-engine
+
+## Open-source works
+
+- Speedready — pacer and RSVP epub reader with word-level translations. https://github.com/cYoren/speedready
+- Licitações MCP — read-only MCP server over Brazilian public procurement open data. https://github.com/cYoren/licitacoes-mcp
+- usbless-dualboot — install Windows beside Linux without a USB stick. https://github.com/cYoren/usbless-dualboot
+- exoself — a temperament for agents expanded deterministically from one 32-byte seed. https://github.com/cYoren/exoself
+- dotfiles — Omarchy 4 and Hyprland on a Dell G15. https://github.com/cYoren/dotfiles
+
+## Research
+
+- scfc — synthetic benchmark and preregistered two-dataset test of structural–functional connectivity coupling. https://github.com/cYoren/SC-FC_coupling
+- Awesome Hands-on Neuroscience — runnable notebooks from spiking neurons to whole-brain imaging. https://github.com/cYoren/awesome-hands-on-neuroscience
+- Dichotic listening trainer — browser trainer with one track per ear, masking noise and difficulty presets. https://github.com/cYoren/Dichotic-audio
+- First-author case report on endocrinopathies from pembrolizumab, Brazilian Journal of Case Reports. https://doi.org/10.52600/2763-583X.bjcr.2025.5.1.bjcr15
+
+## Day job
+
+- MedHub / MedicinaHub — practice software for Brazilian clinics. https://medhub.one
+- OnCall.med / Plantão.med — clinical calculators, interaction checks and prescriptions ready to paste, on iOS, Android, the web and a Chrome side panel. https://oncall.medhub.one

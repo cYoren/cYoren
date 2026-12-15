@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Page not found — Gustavo Marcelino</title>
+  <meta name="robots" content="noindex">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#f5f2ea" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0b0c0a" media="(prefers-color-scheme: dark)">
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="/assets/favicon.ico" sizes="32x32">
+  <link rel="icon" href="/assets/favicon-32.png" type="image/png" sizes="32x32">
+  <link rel="stylesheet" href="/styles.css">
+  <script>
+    (() => {
+      const root = document.documentElement;
+      let theme = null;
+      try { theme = localStorage.getItem("gm-theme"); } catch (e) {}
+      if (theme !== "light" && theme !== "dark") {
+        theme = window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+      }
+      root.dataset.theme = theme;
+    })();
+  </script>
+</head>
+<body>
+  <header class="site-header is-scrolled">
+    <div class="wrap header-inner">
+      <a class="brand" href="/" aria-label="Gustavo Marcelino — home">
+        <svg class="brand-mark" viewBox="0 0 26 26" aria-hidden="true" focusable="false">
+          <rect class="px" x="5.8" y="0.7" width="4.2" height="4.2" rx="0.8"/>
+          <rect class="px" x="10.9" y="0.7" width="4.2" height="4.2" rx="0.8"/>
+          <rect class="px" x="16" y="0.7" width="4.2" height="4.2" rx="0.8"/>
+          <rect class="px" x="0.7" y="5.8" width="4.2" height="4.2" rx="0.8"/>
+          <rect class="px" x="21.1" y="5.8" width="4.2" height="4.2" rx="0.8"/>
+          <rect class="px" x="0.7" y="10.9" width="4.2" height="4.2" rx="0.8"/>
+          <rect class="px-accent" x="10.9" y="10.9" width="4.2" height="4.2" rx="0.8"/>
+          <rect class="px" x="16" y="10.9" width="4.2" height="4.2" rx="0.8"/>
+          <rect class="px" x="21.1" y="10.9" width="4.2" height="4.2" rx="0.8"/>
+          <rect class="px" x="0.7" y="16" width="4.2" height="4.2" rx="0.8"/>
+          <rect class="px" x="21.1" y="16" width="4.2" height="4.2" rx="0.8"/>
+          <rect class="px" x="5.8" y="21.1" width="4.2" height="4.2" rx="0.8"/>
+          <rect class="px" x="10.9" y="21.1" width="4.2" height="4.2" rx="0.8"/>
+          <rect class="px" x="16" y="21.1" width="4.2" height="4.2" rx="0.8"/>
+        </svg>
+        <span class="brand-name">Gustavo Marcelino</span>
+      </a>
+    </div>
+  </header>
+  <main class="not-found">
+    <div class="wrap">
+      <p class="meta">404</p>
+      <h1>Nothing here.</h1>
+      <p>This page does not exist, or it moved. The now page is probably what you wanted.</p>
+      <a class="btn" href="/">Back to the now page</a>
+    </div>
+  </main>
+</body>
+</html>
