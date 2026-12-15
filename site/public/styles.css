@@ -286,20 +286,15 @@ code {
   white-space: nowrap;
 }
 .brand-mark {
-  width: 26px;
-  height: 26px;
+  width: 42px;
+  height: auto;
   flex: none;
+  color: var(--ink);
   overflow: visible;
-  transition: transform 0.2s ease;
-}
-.brand-mark .px {
-  fill: var(--ink);
-}
-.brand-mark .px-accent {
-  fill: var(--accent-bright);
+  transition: color 0.2s ease;
 }
 .brand:hover .brand-mark {
-  transform: translateY(-1px);
+  color: var(--accent);
 }
 
 .site-nav {
