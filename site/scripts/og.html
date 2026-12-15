@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <style>
+    @font-face {
+      font-family: "Instrument Sans";
+      src: url("../public/fonts/instrument-sans.woff2") format("woff2");
+      font-weight: 400 700;
+    }
+    @font-face {
+      font-family: "JetBrains Mono";
+      src: url("../public/fonts/jetbrains-mono.woff2") format("woff2");
+      font-weight: 400 700;
+    }
+    * { box-sizing: border-box; margin: 0; }
+    html, body { width: 1200px; height: 630px; overflow: hidden; }
+    body {
+      position: relative;
+      background: #0a0b09;
+      color: #efeadd;
+      font-family: "Instrument Sans", sans-serif;
+      -webkit-font-smoothing: antialiased;
+    }
+    .grid {
+      position: absolute;
+      inset: 0;
+      background:
+        radial-gradient(900px 420px at 85% -10%, rgba(240, 185, 62, 0.16), transparent 65%),
+        linear-gradient(180deg, #0c0e0a 0%, #0a0b09 60%, #080908 100%);
+    }
+    .ascii {
+      position: absolute;
+      left: 0;
+      right: 0;
+      bottom: -34px;
+      height: 300px;
+      overflow: hidden;
+      -webkit-mask-image: linear-gradient(to bottom, transparent 0%, #000 38%, #000 100%);
+      mask-image: linear-gradient(to bottom, transparent 0%, #000 38%, #000 100%);
+      opacity: 0.92;
+    }
+    .ascii img { width: 1340px; margin-left: -70px; display: block; }
+    .content {
+      position: absolute;
+      inset: 0;
+      padding: 62px 72px;
+      display: flex;
+      flex-direction: column;
+    }
+    .top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-family: "JetBrains Mono", monospace;
+      font-size: 16px;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: #a09c8d;
+    }
+    h1 {
+      margin-top: 64px;
+      font-size: 108px;
+      font-weight: 600;
+      line-height: 0.95;
+      letter-spacing: -0.052em;
+      color: #f4f0e4;
+    }
+    .tagline {
+      margin-top: 26px;
+      max-width: 660px;
+      font-size: 27px;
+      line-height: 1.35;
+      letter-spacing: -0.015em;
+      color: #c8c3b5;
+    }
+    .tagline strong { color: #efeadd; font-weight: 500; }
+    .url {
+      margin-top: auto;
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      align-self: flex-start;
+      font-family: "JetBrains Mono", monospace;
+      font-size: 17px;
+      letter-spacing: 0.02em;
+      color: #f0b93e;
+      padding: 10px 16px;
+      border: 1px solid rgba(240, 185, 62, 0.35);
+      border-radius: 999px;
+      background: rgba(10, 11, 9, 0.72);
+    }
+  </style>
+</head>
+<body>
+  <div class="grid"></div>
+  <div class="ascii"><img src="../public/assets/ascii-still.png" alt=""></div>
+  <div class="content">
+    <div class="top">
+      <span>Updated 15 Dec 2026</span>
+      <span>Personal site</span>
+    </div>
+    <h1>Gustavo Marcelino</h1>
+    <p class="tagline"><strong>Physician in Brazil, moving to Niedersachsen for neurology.</strong> Software for a shift, open-source work and research.</p>
+    <span class="url">gustavocesarmarcelino.tech</span>
+  </div>
+</body>
+</html>

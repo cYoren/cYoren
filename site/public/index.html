@@ -1,0 +1,526 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Now — Gustavo Marcelino</title>
+  <meta name="description" content="Gustavo Marcelino is a physician in Brazil, moving to Niedersachsen for neurology. What he is building now, his open-source work and his research.">
+  <link rel="canonical" href="https://gustavocesarmarcelino.tech/">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#f5f2ea" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0b0c0a" media="(prefers-color-scheme: dark)">
+  <meta name="author" content="Gustavo Cesar Marcelino">
+
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Gustavo Marcelino">
+  <meta property="og:title" content="Now — Gustavo Marcelino">
+  <meta property="og:description" content="Physician in Brazil, moving to Niedersachsen for neurology. Software for a shift, open-source work and research.">
+  <meta property="og:url" content="https://gustavocesarmarcelino.tech/">
+  <meta property="og:image" content="https://gustavocesarmarcelino.tech/assets/og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Now — Gustavo Marcelino. Physician in Brazil, moving to Niedersachsen for neurology.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Now — Gustavo Marcelino">
+  <meta name="twitter:description" content="Physician in Brazil, moving to Niedersachsen for neurology. Software for a shift, open-source work and research.">
+  <meta name="twitter:image" content="https://gustavocesarmarcelino.tech/assets/og.png">
+
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="/assets/favicon.ico" sizes="32x32">
+  <link rel="icon" href="/assets/favicon-32.png" type="image/png" sizes="32x32">
+  <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+  <link rel="preload" href="/fonts/instrument-sans.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/fonts/jetbrains-mono.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/styles.css">
+  <script>
+    (() => {
+      const root = document.documentElement;
+      let theme = null;
+      try { theme = localStorage.getItem("gm-theme"); } catch (e) {}
+      if (theme !== "light" && theme !== "dark") {
+        theme = window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+      }
+      root.dataset.theme = theme;
+    })();
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Gustavo Cesar Marcelino",
+    "alternateName": "Gustavo Marcelino",
+    "url": "https://gustavocesarmarcelino.tech/",
+    "jobTitle": "Physician",
+    "email": "mailto:gustavo.cesar.marcelino4@gmail.com",
+    "sameAs": [
+      "https://github.com/cYoren",
+      "https://www.linkedin.com/in/gustavo-marcelino-443532109/",
+      "https://orcid.org/0009-0000-8283-1737"
+    ]
+  }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+    <defs>
+      <symbol id="i-arrow-up-right" viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"/></symbol>
+      <symbol id="i-arrow-down" viewBox="0 0 24 24"><path d="M12 5v14m0 0-6-6m6 6 6-6"/></symbol>
+      <symbol id="i-star" viewBox="0 0 24 24"><path d="M12 3.4l2.65 5.5 5.95.8-4.35 4.2 1.05 5.9L12 17l-5.3 2.8 1.05-5.9L3.4 9.7l5.95-.8L12 3.4z" fill="currentColor" stroke="none"/></symbol>
+      <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2.2M12 19.3v2.2M4.3 4.3l1.6 1.6M18.1 18.1l1.6 1.6M2.5 12h2.2M19.3 12h2.2M4.3 19.7l1.6-1.6M18.1 5.9l1.6-1.6"/></symbol>
+      <symbol id="i-moon" viewBox="0 0 24 24"><path d="M20.2 14.6A8.6 8.6 0 0 1 9.4 3.8a8.6 8.6 0 1 0 10.8 10.8z"/></symbol>
+      <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></symbol>
+      <symbol id="i-close" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></symbol>
+      <symbol id="i-copy" viewBox="0 0 24 24"><rect x="9" y="9" width="11" height="11" rx="2.5"/><path d="M5 15V5.5A2.5 2.5 0 0 1 7.5 3H17"/></symbol>
+      <symbol id="i-check" viewBox="0 0 24 24"><path d="M5 12.6l4.4 4.4L19 7.4"/></symbol>
+    </defs>
+  </svg>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="#now" aria-label="Gustavo Marcelino — back to top">
+        <svg class="brand-mark" viewBox="0 0 26 26" aria-hidden="true" focusable="false">
+          <rect class="px" x="5.8" y="0.7" width="4.2" height="4.2" rx="0.8"/>
+          <rect class="px" x="10.9" y="0.7" width="4.2" height="4.2" rx="0.8"/>
+          <rect class="px" x="16" y="0.7" width="4.2" height="4.2" rx="0.8"/>
+          <rect class="px" x="0.7" y="5.8" width="4.2" height="4.2" rx="0.8"/>
+          <rect class="px" x="21.1" y="5.8" width="4.2" height="4.2" rx="0.8"/>
+          <rect class="px" x="0.7" y="10.9" width="4.2" height="4.2" rx="0.8"/>
+          <rect class="px-accent" x="10.9" y="10.9" width="4.2" height="4.2" rx="0.8"/>
+          <rect class="px" x="16" y="10.9" width="4.2" height="4.2" rx="0.8"/>
+          <rect class="px" x="21.1" y="10.9" width="4.2" height="4.2" rx="0.8"/>
+          <rect class="px" x="0.7" y="16" width="4.2" height="4.2" rx="0.8"/>
+          <rect class="px" x="21.1" y="16" width="4.2" height="4.2" rx="0.8"/>
+          <rect class="px" x="5.8" y="21.1" width="4.2" height="4.2" rx="0.8"/>
+          <rect class="px" x="10.9" y="21.1" width="4.2" height="4.2" rx="0.8"/>
+          <rect class="px" x="16" y="21.1" width="4.2" height="4.2" rx="0.8"/>
+        </svg>
+        <span class="brand-name">Gustavo Marcelino</span>
+      </a>
+
+      <nav class="site-nav" id="site-nav" aria-label="Sections">
+        <a href="#now" data-nav="now" aria-current="true">Now</a>
+        <a href="#building" data-nav="work">Work</a>
+        <a href="#research" data-nav="research">Research</a>
+        <a href="#contact" data-nav="contact">Contact</a>
+      </nav>
+
+      <div class="header-tools">
+        <button class="icon-btn" id="theme-toggle" type="button" aria-label="Switch to dark theme" aria-pressed="false">
+          <svg class="icon icon-sun" aria-hidden="true"><use href="#i-sun"/></svg>
+          <svg class="icon icon-moon" aria-hidden="true"><use href="#i-moon"/></svg>
+        </button>
+        <button class="icon-btn menu-btn" id="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Open menu">
+          <svg class="icon icon-menu" aria-hidden="true"><use href="#i-menu"/></svg>
+          <svg class="icon icon-close" aria-hidden="true"><use href="#i-close"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <!-- ============================== Now ============================== -->
+    <section class="hero" id="now" aria-labelledby="hero-title">
+      <div class="wrap">
+        <div class="hero-meta">
+          <p class="meta">Updated 15 December 2026</p>
+          <p class="clock">It's <time id="clock-sp">14:32</time> in São Paulo</p>
+        </div>
+
+        <h1 class="hero-title" id="hero-title">Gustavo Marcelino</h1>
+
+        <p class="hero-lede">
+          <strong>I'm a physician in Brazil, moving to Niedersachsen for neurology.</strong>
+          Most of what I write is software for a shift — tools for reading, sleep and symptoms, and a wallpaper engine that draws a whole screen with ASCII.
+          <span class="now-line">Right now that means Aleph, Puzzlestack, Datalyst and the ASCII Paper engine.</span>
+        </p>
+
+        <div class="hero-actions">
+          <a class="btn" href="#building">See what I'm building <svg class="icon" aria-hidden="true"><use href="#i-arrow-down"/></svg></a>
+          <a class="text-link" href="https://github.com/cYoren" target="_blank" rel="me noopener">GitHub <svg class="icon" aria-hidden="true"><use href="#i-arrow-up-right"/></svg></a>
+          <p class="hero-stats" aria-live="polite">
+            <span><strong id="stat-repos-hero">34</strong> public repositories</span>
+            <span class="sep" aria-hidden="true">·</span>
+            <span><strong id="stat-contrib-hero">13,601</strong> contributions in the last year</span>
+          </p>
+        </div>
+
+        <figure class="ascii-frame" id="ascii-frame">
+          <img class="ascii-fallback" src="/assets/ascii-still.png" width="1000" height="280" alt="ASCII art of a flowing golden field of characters, drawn by the ASCII Paper engine" decoding="async">
+          <canvas class="ascii-canvas" id="ascii-canvas" aria-hidden="true"></canvas>
+          <figcaption class="ascii-caption">
+            <span>ASCII Paper — live</span>
+            <span class="ascii-hint">Move your pointer to stir</span>
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- ============================== Building now ============================== -->
+    <section class="section" id="building" aria-labelledby="building-title">
+      <div class="wrap">
+        <header class="section-head">
+          <h2 id="building-title">Building now</h2>
+        </header>
+
+        <div class="cards">
+          <article class="project-card" data-repo="Aleph">
+            <div class="card-top">
+              <span class="tag">Bible reader</span>
+              <span class="card-stars" title="Stars on GitHub"><svg class="icon" aria-hidden="true"><use href="#i-star"/></svg><span data-stars>0</span><span class="sr-only"> stars on GitHub</span></span>
+            </div>
+            <h3><a class="card-link" href="https://github.com/cYoren/Aleph" target="_blank" rel="noopener">Aleph <svg class="icon" aria-hidden="true"><use href="#i-arrow-up-right"/></svg></a></h3>
+            <p>Original-language Bible reader for iOS, Android and macOS, with Hebrew and Greek text, word-level lexicon and morphology, and everything offline.</p>
+            <div class="card-foot">
+              <span class="chip"><i class="lang-dot" data-lang-dot style="--lang:#00B4AB"></i><span data-language>Dart</span></span>
+              <span class="chip">iOS · Android · macOS</span>
+              <span class="card-meta" data-pushed>Updated recently</span>
+            </div>
+          </article>
+
+          <article class="project-card" data-repo="datalyst">
+            <div class="card-top">
+              <span class="tag">Self-hosted tracker</span>
+              <span class="card-stars" title="Stars on GitHub"><svg class="icon" aria-hidden="true"><use href="#i-star"/></svg><span data-stars>1</span><span class="sr-only"> stars on GitHub</span></span>
+            </div>
+            <h3><a class="card-link" href="https://github.com/cYoren/datalyst" target="_blank" rel="noopener">Datalyst <svg class="icon" aria-hidden="true"><use href="#i-arrow-up-right"/></svg></a></h3>
+            <p>Symptoms, sleep, mood, habits and money logged in a few seconds a day, then n-of-1 experiments with randomized schedules and power analysis. Self-hosted and MCP-ready.</p>
+            <div class="card-foot">
+              <span class="chip"><i class="lang-dot" data-lang-dot style="--lang:#3178C6"></i><span data-language>TypeScript</span></span>
+              <span class="chip">Self-hosted</span>
+              <span class="card-meta" data-pushed>Updated recently</span>
+            </div>
+          </article>
+
+          <article class="project-card" data-repo="Puzzlestack">
+            <div class="card-top">
+              <span class="tag">Puzzle deck</span>
+              <span class="card-stars" title="Stars on GitHub"><svg class="icon" aria-hidden="true"><use href="#i-star"/></svg><span data-stars>1</span><span class="sr-only"> stars on GitHub</span></span>
+            </div>
+            <h3><a class="card-link" href="https://github.com/cYoren/Puzzlestack" target="_blank" rel="noopener">Puzzlestack <svg class="icon" aria-hidden="true"><use href="#i-arrow-up-right"/></svg></a></h3>
+            <p>One-minute logic, math, memory, spatial, attention and word puzzles dealt as a deck, in Flutter, on desktop, web and mobile.</p>
+            <div class="card-foot">
+              <span class="chip"><i class="lang-dot" data-lang-dot style="--lang:#00B4AB"></i><span data-language>Dart</span></span>
+              <span class="chip">Flutter</span>
+              <span class="card-meta" data-pushed>Updated recently</span>
+            </div>
+          </article>
+
+          <article class="project-card" data-repo="asciipaper-engine">
+            <div class="card-top">
+              <span class="tag">Wallpaper engine</span>
+              <span class="card-stars" title="Stars on GitHub"><svg class="icon" aria-hidden="true"><use href="#i-star"/></svg><span data-stars>4</span><span class="sr-only"> stars on GitHub</span></span>
+            </div>
+            <h3><a class="card-link" href="https://github.com/cYoren/asciipaper-engine" target="_blank" rel="noopener">ASCII Paper <svg class="icon" aria-hidden="true"><use href="#i-arrow-up-right"/></svg></a></h3>
+            <p>One GLSL <code>cell()</code> function rendered once per character, so a full screen of glyphs costs about as much as one quad. A Wayland live wallpaper in C, with the same shaders in WebGL — like the banner at the top of this page.</p>
+            <div class="card-foot">
+              <span class="chip"><i class="lang-dot" data-lang-dot style="--lang:#7D7D7D"></i><span data-language>C</span></span>
+              <span class="chip">Wayland · WebGL</span>
+              <span class="card-meta" data-pushed>Updated recently</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================== GitHub live band ============================== -->
+    <section class="band" id="github" aria-labelledby="github-title">
+      <div class="wrap">
+        <header class="band-head">
+          <h2 id="github-title">Right now on GitHub</h2>
+          <a class="band-link" href="https://github.com/cYoren" target="_blank" rel="me noopener">Follow @cYoren <svg class="icon" aria-hidden="true"><use href="#i-arrow-up-right"/></svg></a>
+        </header>
+
+        <dl class="stats" aria-label="GitHub statistics">
+          <div class="stat">
+            <dt>Public repositories</dt>
+            <dd id="stat-repos">34</dd>
+          </div>
+          <div class="stat">
+            <dt>Stars across them</dt>
+            <dd id="stat-stars">20</dd>
+          </div>
+          <div class="stat">
+            <dt>Contributions in the last year</dt>
+            <dd id="stat-contrib">13,601</dd>
+          </div>
+          <div class="stat">
+            <dt>Days with a contribution</dt>
+            <dd id="stat-days">243</dd>
+          </div>
+        </dl>
+
+        <div class="band-grid">
+          <div class="heatmap-wrap">
+            <p class="band-label">Contributions a week in the last year</p>
+            <div class="heatmap-scroll" id="heatmap-scroll" tabindex="0" role="group" aria-label="Contribution calendar for the last year">
+              <div class="heatmap" id="heatmap"><p class="band-note">Loading the contribution calendar…</p></div>
+            </div>
+            <div class="heatmap-foot">
+              <span id="heatmap-summary">13,601 contributions across 243 days.</span>
+              <span class="legend" aria-hidden="true">
+                <span>Less</span><i class="hm-lvl-0"></i><i class="hm-lvl-1"></i><i class="hm-lvl-2"></i><i class="hm-lvl-3"></i><i class="hm-lvl-4"></i><span>More</span>
+              </span>
+            </div>
+          </div>
+
+          <div class="activity">
+            <p class="band-label">Latest public activity</p>
+            <ol class="activity-list" id="activity-list">
+              <li class="activity-item">
+                <p class="activity-text"><span class="act">Merged a pull request in</span> <a href="https://github.com/cYoren/datalyst" target="_blank" rel="noopener">datalyst</a></p>
+                <span class="activity-time">recently</span>
+              </li>
+              <li class="activity-item">
+                <p class="activity-text"><span class="act">Opened a pull request in</span> <a href="https://github.com/cYoren/Puzzlestack" target="_blank" rel="noopener">Puzzlestack</a></p>
+                <span class="activity-time">recently</span>
+              </li>
+              <li class="activity-item">
+                <p class="activity-text"><span class="act">Merged a pull request in</span> <a href="https://github.com/cYoren/asciipaper-engine" target="_blank" rel="noopener">asciipaper-engine</a></p>
+                <span class="activity-time">recently</span>
+              </li>
+            </ol>
+            <p class="band-note">From the public GitHub API, cached for five minutes.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================== Open-source works ============================== -->
+    <section class="section" id="work" aria-labelledby="work-title">
+      <div class="wrap">
+        <header class="section-head">
+          <h2 id="work-title">Open-source works</h2>
+        </header>
+
+        <ul class="works-list">
+          <li class="work-row" data-repo="speedready">
+            <div class="work-main">
+              <h3><a class="row-link" href="https://github.com/cYoren/speedready" target="_blank" rel="noopener">Speedready <svg class="icon" aria-hidden="true"><use href="#i-arrow-up-right"/></svg></a></h3>
+              <p>Pacer and RSVP reader for epubs, with the translation sitting above every word you have not marked as learned. GTK4, plus a <a href="https://speedready.vercel.app" target="_blank" rel="noopener">web version</a>.</p>
+            </div>
+            <div class="work-meta">
+              <span class="chip"><i class="lang-dot" data-lang-dot style="--lang:#3572A5"></i><span data-language>Python</span></span>
+              <span class="stars" title="Stars on GitHub"><svg class="icon" aria-hidden="true"><use href="#i-star"/></svg><span data-stars>1</span></span>
+            </div>
+          </li>
+
+          <li class="work-row" data-repo="licitacoes-mcp">
+            <div class="work-main">
+              <h3><a class="row-link" href="https://github.com/cYoren/licitacoes-mcp" target="_blank" rel="noopener">Licitações MCP <svg class="icon" aria-hidden="true"><use href="#i-arrow-up-right"/></svg></a></h3>
+              <p>Read-only MCP server over PNCP and Compras.gov.br open data, with tools for finding a tender, reading its details and comparing prices.</p>
+            </div>
+            <div class="work-meta">
+              <span class="chip"><i class="lang-dot" data-lang-dot style="--lang:#3572A5"></i><span data-language>Python</span></span>
+              <span class="stars" title="Stars on GitHub"><svg class="icon" aria-hidden="true"><use href="#i-star"/></svg><span data-stars>1</span></span>
+            </div>
+          </li>
+
+          <li class="work-row" data-repo="usbless-dualboot">
+            <div class="work-main">
+              <h3><a class="row-link" href="https://github.com/cYoren/usbless-dualboot" target="_blank" rel="noopener">usbless-dualboot <svg class="icon" aria-hidden="true"><use href="#i-arrow-up-right"/></svg></a></h3>
+              <p>Installs Windows next to Linux using the internal SSD as the installer, shrinking LUKS, Btrfs or ext4 in place and putting the boot menu back.</p>
+            </div>
+            <div class="work-meta">
+              <span class="chip"><i class="lang-dot" data-lang-dot style="--lang:#3C7DD9"></i><span data-language>PowerShell</span></span>
+              <span class="stars" title="Stars on GitHub"><svg class="icon" aria-hidden="true"><use href="#i-star"/></svg><span data-stars>3</span></span>
+            </div>
+          </li>
+
+          <li class="work-row" data-repo="exoself">
+            <div class="work-main">
+              <h3><a class="row-link" href="https://github.com/cYoren/exoself" target="_blank" rel="noopener">exoself <svg class="icon" aria-hidden="true"><use href="#i-arrow-up-right"/></svg></a></h3>
+              <p>A temperament for agents drawn from one 32-byte seed and expanded deterministically, so the same seed gives the same agent in any implementation. Python and Rust that agree, listed in the <a href="https://github.com/NousResearch/hermes-agent" target="_blank" rel="noopener">Hermes plugin catalog</a>.</p>
+            </div>
+            <div class="work-meta">
+              <span class="chip"><i class="lang-dot" data-lang-dot style="--lang:#3572A5"></i><span data-language>Python</span></span>
+              <span class="stars" title="Stars on GitHub"><svg class="icon" aria-hidden="true"><use href="#i-star"/></svg><span data-stars>0</span></span>
+            </div>
+          </li>
+
+          <li class="work-row" data-repo="dotfiles">
+            <div class="work-main">
+              <h3><a class="row-link" href="https://github.com/cYoren/dotfiles" target="_blank" rel="noopener">dotfiles <svg class="icon" aria-hidden="true"><use href="#i-arrow-up-right"/></svg></a></h3>
+              <p>Omarchy 4 and Hyprland on a Dell G15, a glassy Quickshell bar, compositor plugins built from source, and the ASCII Paper engine as the wallpaper layer.</p>
+            </div>
+            <div class="work-meta">
+              <span class="chip"><i class="lang-dot" data-lang-dot style="--lang:#89E051"></i><span data-language>Shell</span></span>
+              <span class="stars" title="Stars on GitHub"><svg class="icon" aria-hidden="true"><use href="#i-star"/></svg><span data-stars>0</span></span>
+            </div>
+          </li>
+        </ul>
+
+        <div class="subblock">
+          <div class="subblock-head">
+            <h3 class="subblock-title" id="upstream-title">Patches sent upstream</h3>
+            <p class="section-note">Small fixes sent back to tools I use every day.</p>
+          </div>
+
+          <div class="patch-grid">
+            <article class="patch-card">
+              <h4><a href="https://github.com/diegomura/react-pdf" target="_blank" rel="noopener">react-pdf <svg class="icon" aria-hidden="true"><use href="#i-arrow-up-right"/></svg></a></h4>
+              <p>A checkbox wrote its value as a literal string, so readers saw a checked box as unchecked.</p>
+            </article>
+            <article class="patch-card">
+              <h4><a href="https://github.com/opennextjs/opennextjs-aws" target="_blank" rel="noopener">OpenNext for AWS <svg class="icon" aria-hidden="true"><use href="#i-arrow-up-right"/></svg></a></h4>
+              <p>Rewrites apply every matching rule, the way <code>next start</code> does.</p>
+            </article>
+            <article class="patch-card">
+              <h4><a href="https://github.com/anomalyco/opencode" target="_blank" rel="noopener">OpenCode <svg class="icon" aria-hidden="true"><use href="#i-arrow-up-right"/></svg></a></h4>
+              <p>Punctuation typed with its own key code, and a shell that finished no longer reported as backgrounded.</p>
+            </article>
+            <article class="patch-card">
+              <h4><a href="https://github.com/omacom/omarchy" target="_blank" rel="noopener">Omarchy <svg class="icon" aria-hidden="true"><use href="#i-arrow-up-right"/></svg></a></h4>
+              <p>Font names escaped before it rewrites configs, and an optional ASCII Paper wallpaper installer.</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================== Day job & after hours ============================== -->
+    <section class="section" id="dayjob" aria-labelledby="dayjob-title">
+      <div class="wrap">
+        <header class="section-head">
+          <h2 id="dayjob-title">The day job</h2>
+          <p class="section-note">Closed source, in private repositories.</p>
+        </header>
+
+        <div class="job-grid">
+          <article class="job-card">
+            <span class="tag">Clinic software</span>
+            <h3>MedHub / MedicinaHub</h3>
+            <p>Practice software for Brazilian clinics, with agenda, confirmations, prontuário, documents, telemedicine, access per profile and a recorded consent trail — and licence guides for doctors moving their degree to another country.</p>
+            <div class="job-links">
+              <a href="https://medhub.one" target="_blank" rel="noopener">medhub.one <svg class="icon" aria-hidden="true"><use href="#i-arrow-up-right"/></svg></a>
+              <a href="https://medicinahub.com.br" target="_blank" rel="noopener">medicinahub.com.br <svg class="icon" aria-hidden="true"><use href="#i-arrow-up-right"/></svg></a>
+            </div>
+          </article>
+
+          <article class="job-card">
+            <span class="tag">Clinical reference</span>
+            <h3>OnCall.med / Plantão.med</h3>
+            <p>Calculators, interaction checks and prescriptions ready to paste, with every drug line pointing at a source. On iOS, Android, the web and a Chrome side panel.</p>
+            <div class="job-links">
+              <a href="https://oncall.medhub.one" target="_blank" rel="noopener">oncall.medhub.one <svg class="icon" aria-hidden="true"><use href="#i-arrow-up-right"/></svg></a>
+            </div>
+          </article>
+        </div>
+
+        <div class="subblock">
+          <div class="subblock-head">
+            <h3 class="subblock-title" id="shipped-title">Also shipped</h3>
+            <p class="section-note">Two closed-source apps that started as problems of my own.</p>
+          </div>
+
+          <div class="static-cards">
+            <article class="static-card">
+              <span class="tag">Closed · App Store &amp; Google Play</span>
+              <h4>Advanced Dual N-Back</h4>
+              <p>Working memory training scored the way the studies score it: d-prime at fine N steps, personal baselines and programs.</p>
+            </article>
+            <article class="static-card">
+              <span class="tag">Closed · microphone only</span>
+              <h4>Sightread</h4>
+              <p>Sight reading trained as a reflex, with the microphone as the only input.</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================== Research ============================== -->
+    <section class="section" id="research" aria-labelledby="research-title">
+      <div class="wrap">
+        <header class="section-head">
+          <h2 id="research-title">Research &amp; code</h2>
+        </header>
+
+        <ul class="works-list">
+          <li class="work-row" data-repo="SC-FC_coupling">
+            <div class="work-main">
+              <h3><a class="row-link" href="https://github.com/cYoren/SC-FC_coupling" target="_blank" rel="noopener">scfc <svg class="icon" aria-hidden="true"><use href="#i-arrow-up-right"/></svg></a></h3>
+              <p>Structural and functional connectivity both shrink with distance, so a per-region coupling score can be large when function does not depend on structure at all. A synthetic benchmark with a known ground truth, then a preregistered two-dataset test.</p>
+            </div>
+            <div class="work-meta">
+              <span class="chip"><i class="lang-dot" data-lang-dot style="--lang:#3572A5"></i><span data-language>Python</span></span>
+              <span class="stars" title="Stars on GitHub"><svg class="icon" aria-hidden="true"><use href="#i-star"/></svg><span data-stars>1</span></span>
+            </div>
+          </li>
+
+          <li class="work-row" data-repo="awesome-hands-on-neuroscience">
+            <div class="work-main">
+              <h3><a class="row-link" href="https://github.com/cYoren/awesome-hands-on-neuroscience" target="_blank" rel="noopener">Awesome Hands-on Neuroscience <svg class="icon" aria-hidden="true"><use href="#i-arrow-up-right"/></svg></a></h3>
+              <p>Runnable notebooks, from spiking neurons to whole-brain imaging, written so someone without a neuroscience background can start.</p>
+            </div>
+            <div class="work-meta">
+              <span class="chip"><i class="lang-dot" data-lang-dot style="--lang:#DA5B0B"></i><span data-language>Jupyter Notebook</span></span>
+              <span class="stars" title="Stars on GitHub"><svg class="icon" aria-hidden="true"><use href="#i-star"/></svg><span data-stars>6</span></span>
+            </div>
+          </li>
+
+          <li class="work-row" data-repo="Dichotic-audio">
+            <div class="work-main">
+              <h3><a class="row-link" href="https://github.com/cYoren/Dichotic-audio" target="_blank" rel="noopener">Dichotic listening trainer <svg class="icon" aria-hidden="true"><use href="#i-arrow-up-right"/></svg></a></h3>
+              <p>A different track in each ear plus masking noise and difficulty presets, for training with CAPD and ASD. The audio stays in the browser.</p>
+            </div>
+            <div class="work-meta">
+              <span class="chip"><i class="lang-dot" data-lang-dot style="--lang:#3178C6"></i><span data-language>TypeScript</span></span>
+              <span class="stars" title="Stars on GitHub"><svg class="icon" aria-hidden="true"><use href="#i-star"/></svg><span data-stars>0</span></span>
+            </div>
+          </li>
+        </ul>
+
+        <aside class="publication" aria-label="Publication">
+          <p class="tag">Publication · First author</p>
+          <p class="pub-text">A case report on endocrinopathies from pembrolizumab, in the <em>Brazilian Journal of Case Reports</em>.</p>
+          <a class="pub-doi" href="https://doi.org/10.52600/2763-583X.bjcr.2025.5.1.bjcr15" target="_blank" rel="noopener">doi:10.52600/2763-583X.bjcr.2025.5.1.bjcr15 <svg class="icon" aria-hidden="true"><use href="#i-arrow-up-right"/></svg></a>
+        </aside>
+      </div>
+    </section>
+
+    <!-- ============================== Contact ============================== -->
+    <section class="contact" id="contact" aria-labelledby="contact-title">
+      <div class="wrap">
+        <div class="contact-grid">
+          <div>
+            <h2 id="contact-title">Say hello.</h2>
+            <p class="contact-lede">For anything that does not fit in a GitHub issue, email is the surest way to reach me — in English or Portuguese.</p>
+          </div>
+
+          <div class="contact-card">
+            <p class="band-label">Email</p>
+            <div class="email-row">
+              <a class="email-link" href="mailto:gustavo.cesar.marcelino4@gmail.com">gustavo.cesar.marcelino4@<wbr>gmail.com</a>
+              <button class="copy-btn" id="copy-email" type="button" aria-label="Copy email address">
+                <svg class="icon icon-copy" aria-hidden="true"><use href="#i-copy"/></svg>
+                <svg class="icon icon-check" aria-hidden="true"><use href="#i-check"/></svg>
+              </button>
+            </div>
+            <p class="copy-status" id="copy-status" role="status" aria-live="polite"></p>
+            <div class="social-list">
+              <a href="https://github.com/cYoren" target="_blank" rel="me noopener">GitHub <svg class="icon" aria-hidden="true"><use href="#i-arrow-up-right"/></svg></a>
+              <a href="https://www.linkedin.com/in/gustavo-marcelino-443532109/" target="_blank" rel="me noopener">LinkedIn <svg class="icon" aria-hidden="true"><use href="#i-arrow-up-right"/></svg></a>
+              <a href="https://orcid.org/0009-0000-8283-1737" target="_blank" rel="me noopener">ORCID <svg class="icon" aria-hidden="true"><use href="#i-arrow-up-right"/></svg></a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <p>© 2026 Gustavo Marcelino</p>
+      <p><a class="footer-link" href="https://nownownow.com/about" target="_blank" rel="noopener">This is a now page</a></p>
+    </div>
+  </footer>
+
+  <script src="/js/asciipaper.js" defer></script>
+  <script src="/js/fluid-field.js" defer></script>
+  <script src="/js/banner.js" defer></script>
+  <script src="/app.js" defer></script>
+</body>
+</html>

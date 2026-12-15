@@ -1,0 +1,17 @@
+{
+  "name": "gustavocesarmarcelino-tech",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Personal site for gustavocesarmarcelino.tech — a now page, live GitHub data and a live ASCII Paper banner on Cloudflare Workers.",
+  "type": "module",
+  "scripts": {
+    "snapshot": "node scripts/snapshot.mjs",
+    "og": "node scripts/og.mjs",
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy",
+    "tail": "wrangler tail"
+  },
+  "devDependencies": {
+    "wrangler": "^4.152.0"
+  }
+}
