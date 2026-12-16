@@ -1,4 +1,4 @@
-# Gustavo Marcelino
+# Gustavo César Marcelino
 
 > Médico generalista no Brasil, com atuação em medicina de emergência em Limeira, Vinhedo e Iracemápolis. A caminho da residência em neurologia clínica em Niedersachsen, Alemanha.
 
@@ -10,7 +10,7 @@
 
 ## Perfil
 
-- Nome: Gustavo Marcelino
+- Nome: Gustavo César Marcelino
 - Registro: CRM-SP 000000
 - Atuação: medicina de emergência em Limeira, Vinhedo e Iracemápolis, São Paulo, Brasil
 - Próximo passo: residência em neurologia clínica em Niedersachsen, Alemanha
@@ -37,7 +37,7 @@
 - GitHub: https://github.com/cYoren
 - LinkedIn: https://www.linkedin.com/in/gustavo-marcelino-443532109/
 - ORCID: https://orcid.org/0009-0000-8283-1737
-- E-mail: gustavo.cesar.marcelino4@gmail.com
+- E-mail: gustavo.marcelino@proton.me
 
 ## Aviso
 

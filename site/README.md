@@ -1,16 +1,16 @@
 # gustavocesarmarcelino.tech
 
-Source of the physician personal site for **Gustavo Marcelino**. It lives in the `site/` folder of [cYoren/cYoren](https://github.com/cYoren/cYoren) and is served by a Cloudflare Worker with static assets at **https://gustavocesarmarcelino.tech/**.
+Source of the physician personal site for **Gustavo César Marcelino**. It lives in the `site/` folder of [cYoren/cYoren](https://github.com/cYoren/cYoren) and is served by a Cloudflare Worker with static assets at **https://gustavocesarmarcelino.tech/**.
 
 ## What is on the page
 
 - **Hero**: name, role, cities (Limeira, Vinhedo e Iracemápolis), registration (CRM-SP placeholder), a portrait card and the "private practice in clinical neurology, soon" status. No private appointments are open right now.
 - **Sobre / About**: generalist physician with German citizenship, emergency medicine routine, residency in clinical neurology in Niedersachsen, Germany (starting soon), and the evidence-based writing on Instagram.
 - **Atuação / Practice**: emergency medicine today, clinical neurology next, health communication online.
-- **Conteúdo / Content**: the four latest Instagram posts (one carousel and three reels) with local thumbnails and links to the original posts. Post captions stay in Portuguese on both language pages. YouTube is linked as the place for long videos, coming later.
+- **Conteúdo / Content**: the four latest Instagram posts (carousels and reels) with thumbnails and links to the original posts. `app.js` refreshes the cards from `/api/instagram` on every visit, so new posts appear without a deploy. Post captions stay in Portuguese on both language pages. YouTube is linked as the place for long videos, coming later.
 - **Formação e credenciais / Training and credentials**: medical degree, residency, emergency practice and the first-author case report with its DOI.
 - **Também construo / I also build**: MedHub, OnCall.med, Datalyst and ASCII Paper, with the live WebGL ASCII Paper banner (still fallback under reduced motion, starts when it scrolls near view).
-- **Contato / Contact**: email with a copy button, plus Instagram, YouTube, GitHub, LinkedIn and ORCID.
+- **Contato / Contact**: email (gustavo.marcelino@proton.me) with a copy button, plus Instagram, YouTube, GitHub, LinkedIn and ORCID.
 - **Footer**: copyright, registration and the informational disclaimer.
 
 ## Languages
@@ -30,14 +30,19 @@ Source of the physician personal site for **Gustavo Marcelino**. It lives in the
 
 Then run `npm run og` to rebuild `public/assets/og-pt.png` and `public/assets/og-en.png`. The placeholder is marked with an HTML comment in the pages.
 
-## Instagram snapshot
+## Instagram live feed
 
-Instagram does not expose a public feed without a Meta token or a third-party widget. To keep the page static, fast and free of third-party scripts, the four latest posts were exported from Metricool on 2026-12-15 and are written directly into both language pages:
+Instagram has no public feed without a token, but the account has **Website embeds** enabled. The Worker uses the public embed page for `@drgustavocesarmarcelino`, which returns the latest media without login, then serves the four newest posts as JSON at `/api/instagram`:
 
-- Cards live in `public/pt/index.html` and `public/en/index.html` inside `.ig-grid`.
-- Thumbnails live in `public/assets/instagram/` (`lpa.jpg`, `bracadeira.jpg`, `cafe.jpg`, `melatonina.jpg`, 720x900).
-- To refresh, replace the excerpts, dates, links and images in both files. Keep captions in Portuguese on the English page, since that is the language of the posts.
+- `src/instagram.js` fetches `https://www.instagram.com/drgustavocesarmarcelino/embed/` with browser-like headers, reads the `contextJSON` payload (`graphql_media`), and normalizes each post to `code`, `kind` (`carousel`, `reel`, `photo`), `taken_at`, `image`, `permalink` and `text` (first paragraph of the caption, at most 190 characters).
+- `/api/instagram` caches the result at the edge for 240 seconds (`caches.default`). On an Instagram error or a layout change, it serves the static snapshot `public/data/instagram.json` instead, so the endpoint always answers with usable data.
+- `public/app.js` fetches `/api/instagram` with `cache: "no-store"` after page load, preloads the four cover images, and swaps the cards in `.ig-grid` only when all four are valid and loaded. Without JavaScript, or if the fetch or images fail, the static cards in the HTML stay in place.
+- The static cards in `public/pt/index.html` and `public/en/index.html` mirror the snapshot (`public/data/instagram.json`): the four latest posts as of 2026-12-15, with thumbnails in `public/assets/instagram/` (`pressao.jpg`, `lpa.jpg`, `lpa-nejm.jpg`, `bracadeira.jpg`, 720x900, cropped 4:5 with the focus at 22% from the top). Live covers use the same `object-position` in CSS.
+- Live dates are formatted in `America/Sao_Paulo`: `15 dez 2026` on the Portuguese page and `Dec 15, 2026` on the English page. Kind labels are localized; captions remain in Portuguese on both pages.
+- Refresh the snapshot by updating both HTML grids, replacing the thumbnails and rewriting `public/data/instagram.json` from `/api/instagram` (swap the remote `image` URLs for local `/assets/instagram/...` paths).
 - The handle is `@drgustavocesarmarcelino` and the channel for long videos is `UCBPAU9o39oeA5PO3cvym8Ow`.
+
+If the embed page ever stops returning `contextJSON`, the live endpoint falls back to the snapshot and the page still works. Fix or replace `src/instagram.js` at that point.
 
 ## Project layout
 
@@ -46,27 +51,31 @@ public/
   pt/index.html       Portuguese page (generated by hand, committed)
   en/index.html       English page (generated by hand, committed)
   styles.css          tokens, light and dark themes, all components
-  app.js              theme, menu, scrollspy, copy-email (localized)
+  app.js              theme, menu, scrollspy, Instagram refresh, copy-email (localized)
   js/
     asciipaper.js     ASCII Paper renderer (vendored from the engine repo)
     fluid-field.js    pointer-driven fluid wake (vendored)
     banner.js         wires the engine into the Projects frame, lazy start
   assets/
-    logo.svg          GC monogram master (true vector path, currentColor)
+    logo.svg          smooth GC monogram master (true vector path, currentColor)
+    brand/
+      gc-pixel.svg/.png   pixel GC monogram, 52-column grid (ASCII Paper vibe)
+      gc-dither.svg/.png  dithered GC monogram, gradient with scanline runs (MedHub)
     favicon.svg/.ico/.png, apple-touch-icon.png
-    portrait.jpg      portrait, 460x460
-    instagram/        four post thumbnails, 720x900
+    portrait.jpg      real portrait, 480x480
+    instagram/        four snapshot thumbnails, 720x900
     ascii-still.png   still fallback for the banner
     og-pt.png, og-en.png
+  data/instagram.json static snapshot used as the /api/instagram fallback
   fonts/              Instrument Sans, Instrument Sans italic, JetBrains Mono (woff2)
   404.html            bilingual not-found page
   _headers            security and cache headers for static assets
   robots.txt, sitemap.xml, llms.txt
 src/
-  index.js            Worker: language detection, /lang/*, /pt/ /en/, www and /now redirects
+  index.js            Worker: language detection, /lang/*, /pt/ /en/, www and /now redirects, /api/instagram
+  instagram.js        reads the public Instagram profile embed and normalizes the latest posts
 scripts/
   og.mjs + og.html    renders both share images with headless Chromium
-  apple-touch-icon.svg  GC monogram on a dark tile, source for the 180px icon
 wrangler.jsonc        Worker, assets and custom domains
 ```
 
@@ -77,9 +86,18 @@ wrangler.jsonc        Worker, assets and custom domains
 | `/` | Portuguese for visitors from Brazil, English otherwise; remembers the `lang` cookie. |
 | `/pt/`, `/en/` | Explicit language versions. `/pt` and `/en` redirect to the slash versions. |
 | `/lang/pt`, `/lang/en` | Sets the language cookie and returns to `/`. Accepts `?next=/pt/` or `?next=/en/`. |
+| `/api/instagram` | Latest four Instagram posts as JSON, edge-cached for 240 seconds, snapshot fallback. |
 | `/now` | `301` to `/`. |
 | `www.gustavocesarmarcelino.tech/*` | `301` to the apex domain. |
 | anything else | `404.html` with a `404` status. |
+
+## Brand marks and icons
+
+- `public/assets/logo.svg` is the master GC monogram used in the header and the 404 page (smooth, `currentColor`).
+- `public/assets/brand/gc-pixel.svg` is the pixel version: the master rasterized to a 52-column grid and rebuilt as amber rounded cells (880 cells, `viewBox="0 0 1040 640"`), with a 1200px PNG on the dark background (`gc-pixel.png`). Made for tech surfaces and ASCII Paper-style layouts.
+- `public/assets/brand/gc-dither.svg` is the dither version: the master on a 150-column grid with an ordered 4x4 Bayer threshold and a brightness gradient, filled with horizontal runs (2537 runs, `viewBox="0 0 1200 744"`), with a 1200px PNG on the dark background (`gc-dither.png`). Made for MedHub sections.
+- The site itself keeps the smooth monogram. The share images use the smooth mark in amber.
+- `favicon.svg` is a 16x16 pixel-grid mark (14x9 amber cells on a dark rounded tile) so it stays legible at 16px. `favicon.ico` holds 16, 32 and 48px renders, `favicon-32.png` is the 32px PNG, and `apple-touch-icon.png` is 180px with the pixel monogram (`gc-pixel.svg`) on the dark background. Pages link them with `?v=2` to bypass old caches.
 
 ## Develop locally
 
@@ -88,7 +106,7 @@ npm install
 npm run dev        # wrangler dev on http://localhost:8787
 ```
 
-In local dev there is no Cloudflare country for the request, so `/` follows `Accept-Language`. To exercise the routing:
+In local dev there is no Cloudflare country for the request, so `/` follows `Accept-Language`. To exercise the routing and the Instagram endpoint:
 
 ```bash
 curl -I http://localhost:8787/                              # detected page
@@ -98,6 +116,7 @@ curl -I http://localhost:8787/lang/pt                      # sets cookie, 302 to
 curl -s -b 'lang=pt' http://localhost:8787/                # Portuguese regardless of country
 curl -I http://localhost:8787/pt/                          # explicit Portuguese URL
 curl -I http://localhost:8787/en/                          # explicit English URL
+curl -s http://localhost:8787/api/instagram                # live posts or snapshot fallback
 ```
 
 Direct `/pt/` and `/en/` are also available in the local browser.
@@ -107,7 +126,7 @@ Direct `/pt/` and `/en/` are also available in the local browser.
 From `site/` in this repository:
 
 ```bash
-npm run og         # optional, rebuild share images after copy or CRM changes
+npm run og         # optional, rebuild share images after copy, name or CRM changes
 npm run deploy     # wrangler deploy
 ```
 
@@ -122,10 +141,10 @@ Wrangler uses the logged-in OAuth session (`wrangler login`) or `CLOUDFLARE_API_
 
 ## Credits
 
-- **Monogram**: Gustavo Marcelino's GC mark, traced from the brand image into `public/assets/logo.svg` (one path, 2 subpaths, 66 cubic curves and 6 lines, `fill="currentColor"`, `fill-rule="evenodd"`, `viewBox="0 0 1000 619.76"`). Favicons and the Apple touch icon are the amber monogram on a dark tile; the share images carry it in amber.
+- **Monogram**: Gustavo César Marcelino's GC mark, traced from the brand image into `public/assets/logo.svg` (one path, 2 subpaths, 66 cubic curves and 6 lines, `fill="currentColor"`, `fill-rule="evenodd"`, `viewBox="0 0 1000 619.76"`). The pixel and dither variations in `public/assets/brand/` derive from the same master. Favicons and the Apple touch icon are amber marks on a dark tile; the share images carry the smooth mark in amber.
 - **ASCII Paper**: the renderer, GLSL and fluid wake in `public/js/` and `public/assets/ascii-still.png` come from [cYoren/asciipaper-engine](https://github.com/cYoren/asciipaper-engine). The fluid field is ported from `asciify-engine` (MIT, © ayangabryl).
 - **Fonts**: Instrument Sans and JetBrains Mono, SIL Open Font License 1.1, via Fontsource.
-- **Portrait and Instagram posts**: Gustavo Marcelino.
+- **Portrait and Instagram posts**: Gustavo César Marcelino.
 - **Research links**: DOI as listed in the profile README.
 
-MIT © 2026 Gustavo Marcelino.
+MIT © 2026 Gustavo César Marcelino.

@@ -1,0 +1,43 @@
+{
+  "profile": {
+    "username": "drgustavocesarmarcelino",
+    "followers": 479,
+    "posts": 8
+  },
+  "items": [
+    {
+      "code": "Dg_DlTyiAGD",
+      "kind": "reel",
+      "taken_at": 1797372213000,
+      "image": "/assets/instagram/pressao.jpg",
+      "permalink": "https://www.instagram.com/reel/Dg_DlTyiAGD/",
+      "text": "Sua pressão está em 12 por 8 com remédio? Baixar mais pode cobrar do rim."
+    },
+    {
+      "code": "Dg3VLXpFYLz",
+      "kind": "carousel",
+      "taken_at": 1797112959000,
+      "image": "/assets/instagram/lpa.jpg",
+      "permalink": "https://www.instagram.com/p/Dg3VLXpFYLz/",
+      "text": "Derrubar a lipoproteína(a) em 78% não reduziu infarto. O ensaio Lp(a)HORIZON testou exatamente isso e o resultado veio neutro."
+    },
+    {
+      "code": "Dg0wUG4MSiD",
+      "kind": "reel",
+      "taken_at": 1797026564000,
+      "image": "/assets/instagram/lpa-nejm.jpg",
+      "permalink": "https://www.instagram.com/reel/Dg0wUG4MSiD/",
+      "text": "Em novembro de 2026, o NEJM publicou o Lp(a)HORIZON. O pelacarsen derrubou a lipoproteína(a) em 78%: mediana de 236 para 64,4 nmol/L em 12 meses. E os infartos não caíram."
+    },
+    {
+      "code": "Dgvm2K-l2ZR",
+      "kind": "carousel",
+      "taken_at": 1796853817000,
+      "image": "/assets/instagram/bracadeira.jpg",
+      "permalink": "https://www.instagram.com/p/Dgvm2K-l2ZR/",
+      "text": "Antes de achar que sua pressão disparou, olhe a faixa impressa na braçadeira."
+    }
+  ],
+  "fetched_at": "2026-12-16T00:47:09.146Z",
+  "source": "snapshot"
+}
