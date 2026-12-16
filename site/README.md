@@ -97,7 +97,7 @@ wrangler.jsonc        Worker, assets and custom domains
 - `public/assets/brand/gc-pixel.svg` is the pixel version: the master rasterized to a 52-column grid and rebuilt as amber rounded cells (880 cells, `viewBox="0 0 1040 640"`), with a 1200px PNG on the dark background (`gc-pixel.png`). Made for tech surfaces and ASCII Paper-style layouts.
 - `public/assets/brand/gc-dither.svg` is the dither version: the master on a 150-column grid with an ordered 4x4 Bayer threshold and a brightness gradient, filled with horizontal runs (2537 runs, `viewBox="0 0 1200 744"`), with a 1200px PNG on the dark background (`gc-dither.png`). Made for MedHub sections.
 - The site itself keeps the smooth monogram. The share images use the smooth mark in amber.
-- `favicon.svg` is a 16x16 pixel-grid mark (14x9 amber cells on a dark rounded tile) so it stays legible at 16px. `favicon.ico` holds 16, 32 and 48px renders, `favicon-32.png` is the 32px PNG, and `apple-touch-icon.png` is 180px with the pixel monogram (`gc-pixel.svg`) on the dark background. Pages link them with `?v=2` to bypass old caches.
+- `favicon.svg` uses the smooth GC monogram (`logo.svg`) in dark ink on an amber rounded tile, so it stays legible and on-brand in both light and dark browser tabs. `favicon.ico` holds 16, 32 and 48px renders, `favicon-32.png` is the 32px PNG, and `apple-touch-icon.png` is 180px with the ink monogram on a full amber tile. The icons do not use the pixel or dither variations. Pages link them with `?v=3` to bypass old caches.
 
 ## Develop locally
 
@@ -136,12 +136,12 @@ Wrangler uses the logged-in OAuth session (`wrangler login`) or `CLOUDFLARE_API_
 
 - Copy lives directly in `public/pt/index.html` and `public/en/index.html`. Keep both in step when changing facts, sections or links. The pages intentionally avoid em dashes (U+2014) and en dashes (U+2013) in visible copy.
 - The "Now" status items are the `.hero-status` block in the hero. Update the text when private appointments open or when the residency starts.
-- The portrait is `public/assets/portrait.jpg`; replace it with a newer photo at the same path to update both pages.
+- The portrait is `public/assets/portrait.jpg` (currently linked as `portrait.jpg?v=2` in both pages because the asset cache lasts a day). When replacing the photo at the same path, bump that `?v=` number in `public/pt/index.html` and `public/en/index.html`.
 - Registration number: see "CRM placeholder" above.
 
 ## Credits
 
-- **Monogram**: Gustavo César Marcelino's GC mark, traced from the brand image into `public/assets/logo.svg` (one path, 2 subpaths, 66 cubic curves and 6 lines, `fill="currentColor"`, `fill-rule="evenodd"`, `viewBox="0 0 1000 619.76"`). The pixel and dither variations in `public/assets/brand/` derive from the same master. Favicons and the Apple touch icon are amber marks on a dark tile; the share images carry the smooth mark in amber.
+- **Monogram**: Gustavo César Marcelino's GC mark, traced from the brand image into `public/assets/logo.svg` (one path, 2 subpaths, 66 cubic curves and 6 lines, `fill="currentColor"`, `fill-rule="evenodd"`, `viewBox="0 0 1000 619.76"`). The pixel and dither variations in `public/assets/brand/` derive from the same master. Favicons and the Apple touch icon use the smooth ink monogram on amber tiles; the share images carry the smooth mark in amber.
 - **ASCII Paper**: the renderer, GLSL and fluid wake in `public/js/` and `public/assets/ascii-still.png` come from [cYoren/asciipaper-engine](https://github.com/cYoren/asciipaper-engine). The fluid field is ported from `asciify-engine` (MIT, © ayangabryl).
 - **Fonts**: Instrument Sans and JetBrains Mono, SIL Open Font License 1.1, via Fontsource.
 - **Portrait and Instagram posts**: Gustavo César Marcelino.
