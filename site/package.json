@@ -2,7 +2,7 @@
   "name": "gustavocesarmarcelino-tech",
   "version": "1.0.0",
   "private": true,
-  "description": "Physician personal site for gustavocesarmarcelino.tech: bilingual PT-BR and English, Instagram snapshot, live ASCII Paper banner, Cloudflare Workers.",
+  "description": "Physician personal site for gustavocesarmarcelino.tech: bilingual PT-BR and English, Instagram live feed with snapshot fallback, live ASCII Paper banner, Cloudflare Workers.",
   "type": "module",
   "scripts": {
     "og": "node scripts/og.mjs",

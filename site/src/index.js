@@ -1,10 +1,14 @@
 // Cloudflare Worker for gustavocesarmarcelino.tech
 // Static files live in /public. This Worker picks the page language from the
 // visitor's country (Brazil gets Portuguese, everywhere else gets English),
-// honours the lang cookie and serves /pt/ and /en/ explicitly.
+// honours the lang cookie, serves /pt/ and /en/, and refreshes the Instagram
+// cards from the profile embed page.
+
+import { collectInstagram, INSTAGRAM_USER } from "./instagram.js";
 
 const CANONICAL_HOST = "gustavocesarmarcelino.tech";
 const LANGS = { pt: "pt-BR", en: "en" };
+const INSTAGRAM_CACHE_SECONDS = 240;
 
 function cookieLang(request) {
   const cookie = request.headers.get("cookie") || "";
@@ -41,8 +45,66 @@ function languageCookie(lang, url) {
   return `lang=${lang}; Path=/; Max-Age=31536000; SameSite=Lax${secure}`;
 }
 
+const jsonHeaders = (extra = {}) => ({
+  "content-type": "application/json; charset=utf-8",
+  ...extra,
+});
+
+async function handleInstagram(request, env, ctx, url) {
+  if (request.method !== "GET" && request.method !== "HEAD") {
+    return new Response(JSON.stringify({ error: "method_not_allowed" }), {
+      status: 405,
+      headers: jsonHeaders({ allow: "GET, HEAD", "cache-control": "no-store" }),
+    });
+  }
+
+  const cache = caches.default;
+  const cacheKey = new Request(new URL("/api/instagram", url.origin).toString(), { method: "GET" });
+  const hit = await cache.match(cacheKey);
+  if (hit) {
+    const storedAt = Number(hit.headers.get("x-cached-at") || 0);
+    if (Date.now() - storedAt < INSTAGRAM_CACHE_SECONDS * 1000) {
+      const headers = new Headers(hit.headers);
+      headers.set("x-cache", "HIT");
+      headers.set("cache-control", "public, max-age=60");
+      headers.delete("x-cached-at");
+      return new Response(hit.body, { status: 200, headers });
+    }
+  }
+
+  try {
+    const data = await collectInstagram({ handle: INSTAGRAM_USER });
+    const body = JSON.stringify(data);
+    const cacheable = new Response(body, {
+      headers: jsonHeaders({
+        "cache-control": `public, max-age=${INSTAGRAM_CACHE_SECONDS}`,
+        "x-cached-at": String(Date.now()),
+      }),
+    });
+    ctx.waitUntil(cache.put(cacheKey, cacheable));
+    return new Response(body, {
+      status: 200,
+      headers: jsonHeaders({ "cache-control": "public, max-age=60", "x-cache": "MISS" }),
+    });
+  } catch (error) {
+    try {
+      const snapshot = await env.ASSETS.fetch(new Request(new URL("/data/instagram.json", url.origin).toString(), { method: "GET" }));
+      if (snapshot.ok) {
+        return new Response(await snapshot.text(), {
+          status: 200,
+          headers: jsonHeaders({ "cache-control": "no-store", "x-cache": "FALLBACK" }),
+        });
+      }
+    } catch {}
+    return new Response(JSON.stringify({ error: "instagram_unavailable" }), {
+      status: 502,
+      headers: jsonHeaders({ "cache-control": "no-store" }),
+    });
+  }
+}
+
 export default {
-  async fetch(request, env) {
+  async fetch(request, env, ctx) {
     const url = new URL(request.url);
     const { pathname, search, hostname } = url;
 
@@ -53,6 +115,10 @@ export default {
     // One canonical host: send www to the apex.
     if (hostname === `www.${CANONICAL_HOST}`) {
       return Response.redirect(`https://${CANONICAL_HOST}${pathname}${search}`, 301);
+    }
+
+    if (pathname === "/api/instagram") {
+      return handleInstagram(request, env, ctx, url);
     }
 
     // Remember an explicit language choice from the header toggle, then return to the page.
