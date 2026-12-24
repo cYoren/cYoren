@@ -1,3 +1,5 @@
+<!-- Status: current. Owner: this file for GitHub profile copy only; site content is owned by site/public/pt/index.html and site/public/en/index.html, site operations by site/README.md, and the docs index and write rules by AGENTS.md. Last verified: 2026-12-24 classification only; personal and professional status claims in the visible copy were not rechecked and are verify-before-use. This file is the public GitHub profile, so classification lives in this comment and in AGENTS.md, not in visible text. Dichotic-audio is an archived repo and is labelled archived below, not current work. -->
+
 <p align="center">
   <picture>
     <source srcset="assets/banner.webp" type="image/webp">
@@ -29,7 +31,7 @@ Most of what I write is software for a shift: a self-hosted tracker for my own s
 
 - **[scfc](https://github.com/cYoren/SC-FC_coupling)** [![GitHub stars](https://img.shields.io/github/stars/cYoren/SC-FC_coupling?style=flat&color=gold)](https://github.com/cYoren/SC-FC_coupling): structural and functional connectivity both shrink with distance, so a per-region coupling score can be large when function does not depend on structure at all. A synthetic benchmark with a known ground truth, then a preregistered two-dataset test.
 - **[Awesome Hands-on Neuroscience](https://github.com/cYoren/awesome-hands-on-neuroscience)** [![GitHub stars](https://img.shields.io/github/stars/cYoren/awesome-hands-on-neuroscience?style=flat&color=gold)](https://github.com/cYoren/awesome-hands-on-neuroscience): runnable notebooks, from spiking neurons to whole-brain imaging, written so someone without a neuroscience background can start.
-- **[Dichotic listening trainer](https://github.com/cYoren/Dichotic-audio)** [![GitHub stars](https://img.shields.io/github/stars/cYoren/Dichotic-audio?style=flat&color=gold)](https://github.com/cYoren/Dichotic-audio): a different track in each ear plus masking noise and difficulty presets, for training with CAPD and ASD. The audio stays in the browser.
+- **[Dichotic listening trainer](https://github.com/cYoren/Dichotic-audio)** (archived) [![GitHub stars](https://img.shields.io/github/stars/cYoren/Dichotic-audio?style=flat&color=gold)](https://github.com/cYoren/Dichotic-audio): a different track in each ear plus masking noise and difficulty presets, for training with CAPD and ASD. The audio stays in the browser.
 - First author on a case report about endocrinopathies from pembrolizumab, in the *Brazilian Journal of Case Reports*: [doi:10.52600/2763-583X.bjcr.2025.5.1.bjcr15](https://doi.org/10.52600/2763-583X.bjcr.2025.5.1.bjcr15).
 
 ## After hours

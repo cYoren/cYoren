@@ -1,3 +1,5 @@
+Status: current for site operations. Owner: this file for how the site is built, routed, deployed and updated; the visible site copy itself is owned by `public/pt/index.html` and `public/en/index.html`, and GitHub profile copy by the root `README.md`. Last verified: 2026-12-24 classification only; live site state was not rechecked. Dated status claims described below (cities served, CRM placeholder, private practice soon and no private appointments open, residency starting soon, emergency medicine today and clinical neurology next, YouTube coming later, and the Instagram snapshot date) are verify-before-use: check the live pages and Gustavo's current status before quoting or updating them, and update every surface that repeats a changed fact in the same PR (see `../AGENTS.md`).
+
 # gustavocesarmarcelino.tech
 
 Source of the physician personal site for **Gustavo César Marcelino**. It lives in the `site/` folder of [cYoren/cYoren](https://github.com/cYoren/cYoren) and is served by a Cloudflare Worker with static assets at **https://gustavocesarmarcelino.tech/**.
