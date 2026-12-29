@@ -13,7 +13,7 @@ separate index would be sprawl.
 | Doc | Status | Owner of |
 | --- | --- | --- |
 | `README.md` | current, classification in an HTML comment | GitHub profile copy: who Gustavo is on GitHub, project and research lists, profile contact links |
-| `site/README.md` | current for site operations, dated status claims verify-before-use | How the site is built, routed, deployed and updated, including the CRM placeholder replacement list and the Instagram snapshot refresh steps |
+| `site/README.md` | current for site operations, dated status claims verify-before-use | How the site is built, routed, deployed and updated, including the registration number locations and the Instagram snapshot refresh steps |
 | `AGENTS.md` (this file) | current | Docs index, canonical owners and write rules |
 
 Precedence: live GitHub profile and live site > site source under
@@ -28,7 +28,7 @@ and the source before citing it.
   Visible site content: `site/public/pt/index.html` and
   `site/public/en/index.html`, kept in step with each other in the same
   PR. Site operations (routes, deploy, language routing, Instagram feed,
-  brand assets, CRM placeholder steps): `site/README.md`, with
+  brand assets, registration number locations): `site/README.md`, with
   `site/wrangler.jsonc` and `site/package.json` as the config owners it
   describes. Other copies are pointers, not second copies of the fact.
 - Shared facts change everywhere in the same PR, or not at all. Identity
@@ -43,7 +43,7 @@ and the source before citing it.
 - Dated status claims are verify-before-use, never copy-forward truth.
   That covers, as written at classification on 2026-12-24: moving to
   Niedersachsen for neurology, residency starting soon, cities served,
-  the CRM placeholder, private practice soon with no private appointments
+  private practice soon with no private appointments
   open, emergency medicine today and clinical neurology next, and
   coming-later items. Verify against the live surface and Gustavo's
   current status before quoting, reusing or updating them. Do not invent

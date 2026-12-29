@@ -1,4 +1,4 @@
-<!-- Status: current. Owner: this file for GitHub profile copy only; site content is owned by site/public/pt/index.html and site/public/en/index.html, site operations by site/README.md, and the docs index and write rules by AGENTS.md. Last verified: 2026-12-24 classification only; personal and professional status claims in the visible copy were not rechecked and are verify-before-use. This file is the public GitHub profile, so classification lives in this comment and in AGENTS.md, not in visible text. Dichotic-audio is an archived repo and is labelled archived below, not current work. -->
+<!-- Status: current. Owner: this file for GitHub profile copy only; site content is owned by site/public/pt/index.html and site/public/en/index.html, site operations by site/README.md, and the docs index and write rules by AGENTS.md. Last verified: 2026-12-29 for the CRM-SP 297708 registration; other personal and professional status claims in the visible copy were not rechecked and are verify-before-use. This file is the public GitHub profile, so classification lives in this comment and in AGENTS.md, not in visible text. Dichotic-audio is an archived repo and is labelled archived below, not current work. -->
 
 <p align="center">
   <picture>
@@ -7,7 +7,7 @@
   </picture>
 </p>
 
-I'm Gustavo, a physician in Brazil, moving to Niedersachsen for neurology.
+I'm Gustavo, a physician in Brazil (CRM-SP 297708), moving to Niedersachsen for neurology.
 
 Most of what I write is software for a shift: a self-hosted tracker for my own symptoms, a reader that paces me through an epub, an engine that draws a whole screen with ASCII. When a tool I use every day gets in my way, I send a patch back to its repository.
 

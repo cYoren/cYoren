@@ -1,4 +1,4 @@
-Status: current for site operations. Owner: this file for how the site is built, routed, deployed and updated; the visible site copy itself is owned by `public/pt/index.html` and `public/en/index.html`, and GitHub profile copy by the root `README.md`. Last verified: 2026-12-24 classification only; live site state was not rechecked. Dated status claims described below (cities served, CRM placeholder, private practice soon and no private appointments open, residency starting soon, emergency medicine today and clinical neurology next, YouTube coming later, and the Instagram snapshot date) are verify-before-use: check the live pages and Gustavo's current status before quoting or updating them, and update every surface that repeats a changed fact in the same PR (see `../AGENTS.md`).
+Status: current for site operations. Owner: this file for how the site is built, routed, deployed and updated; the visible site copy itself is owned by `public/pt/index.html` and `public/en/index.html`, and GitHub profile copy by the root `README.md`. Last verified: 2026-12-29 for the CRM-SP 297708 registration in source; live site state was not rechecked. Dated status claims described below (cities served, private practice soon and no private appointments open, residency starting soon, emergency medicine today and clinical neurology next, YouTube coming later, and the Instagram snapshot date) are verify-before-use: check the live pages and Gustavo's current status before quoting or updating them, and update every surface that repeats a changed fact in the same PR (see `../AGENTS.md`).
 
 # gustavocesarmarcelino.tech
 
@@ -6,7 +6,7 @@ Source of the physician personal site for **Gustavo César Marcelino**. It lives
 
 ## What is on the page
 
-- **Hero**: name, role, cities (Limeira, Vinhedo e Iracemápolis), registration (CRM-SP placeholder), a portrait card and the "private practice in clinical neurology, soon" status. No private appointments are open right now.
+- **Hero**: name, role, cities (Limeira, Vinhedo e Iracemápolis), registration (CRM-SP 297708), a portrait card and the "private practice in clinical neurology, soon" status. No private appointments are open right now.
 - **Sobre / About**: generalist physician with German citizenship, emergency medicine routine, residency in clinical neurology in Niedersachsen, Germany (starting soon), and the evidence-based writing on Instagram.
 - **Atuação / Practice**: emergency medicine today, clinical neurology next, health communication online.
 - **Conteúdo / Content**: the four latest Instagram posts (carousels and reels) with thumbnails and links to the original posts. `app.js` refreshes the cards from `/api/instagram` on every visit, so new posts appear without a deploy. Post captions stay in Portuguese on both language pages. YouTube is linked as the place for long videos, coming later.
@@ -22,15 +22,16 @@ Source of the physician personal site for **Gustavo César Marcelino**. It lives
 - The header toggle points to `/lang/pt` or `/lang/en`: the Worker sets a one-year `lang` cookie and returns to `/`, so the manual choice wins over geolocation afterwards. `/` with `?lang=pt` or `?lang=en` sets the same cookie.
 - HTML responses carry `Content-Language` and `Vary: Cookie, CF-IPCountry, Accept-Language`.
 
-## CRM placeholder
+## Registration number
 
-`CRM-SP 000000` is a placeholder and appears in both pages (hero meta, profile card, training list, footer) and in the share images. When the real number arrives, replace every `CRM-SP 000000` in:
+`CRM-SP 297708` appears in both pages (hero meta, profile card, training list, footer), in `public/llms.txt` and in the share images. It lives in:
 
 - `public/pt/index.html`
 - `public/en/index.html`
-- `scripts/og.html`
+- `public/llms.txt`
+- `scripts/og.mjs` (the share image eyebrow text)
 
-Then run `npm run og` to rebuild `public/assets/og-pt.png` and `public/assets/og-en.png`. The placeholder is marked with an HTML comment in the pages.
+After changing it, run `npm run og` to rebuild `public/assets/og-pt.png` and `public/assets/og-en.png`.
 
 ## Instagram live feed
 
@@ -139,7 +140,7 @@ Wrangler uses the logged-in OAuth session (`wrangler login`) or `CLOUDFLARE_API_
 - Copy lives directly in `public/pt/index.html` and `public/en/index.html`. Keep both in step when changing facts, sections or links. The pages intentionally avoid em dashes (U+2014) and en dashes (U+2013) in visible copy.
 - The "Now" status items are the `.hero-status` block in the hero. Update the text when private appointments open or when the residency starts.
 - The portrait is `public/assets/portrait.jpg` (currently linked as `portrait.jpg?v=2` in both pages because the asset cache lasts a day). When replacing the photo at the same path, bump that `?v=` number in `public/pt/index.html` and `public/en/index.html`.
-- Registration number: see "CRM placeholder" above.
+- Registration number: see "Registration number" above.
 
 ## Credits
 
