@@ -18,7 +18,7 @@ Merged upstream:
 - **[react-pdf](https://github.com/diegomura/react-pdf)** [![GitHub stars](https://img.shields.io/github/stars/diegomura/react-pdf?style=flat&color=gold)](https://github.com/diegomura/react-pdf): a checkbox wrote its value as a literal string, so readers saw a checked box as unchecked.
 - **[OpenNext for AWS](https://github.com/opennextjs/opennextjs-aws)** [![GitHub stars](https://img.shields.io/github/stars/opennextjs/opennextjs-aws?style=flat&color=gold)](https://github.com/opennextjs/opennextjs-aws): rewrites apply every matching rule, the way `next start` does.
 - **[omarchy-widgets](https://github.com/SimonSchubert/omarchy-widgets)** [![GitHub stars](https://img.shields.io/github/stars/SimonSchubert/omarchy-widgets?style=flat&color=gold)](https://github.com/SimonSchubert/omarchy-widgets): a Datalyst tracker widget, local-only by default with optional cloud sync, plus Asciipaper Pro and Puzzlestack launcher faces.
-- **[Hermes Agent](https://github.com/NousResearch/hermes-agent)** [![GitHub stars](https://img.shields.io/github/stars/NousResearch/hermes-agent?style=flat&color=gold)](https://github.com/NousResearch/hermes-agent): the exoself entry in its plugin catalog.
+- **[Hermes Agent](https://github.com/NousResearch/hermes-agent)** [![GitHub stars](https://img.shields.io/github/stars/NousResearch/hermes-agent?style=flat&color=gold)](https://github.com/NousResearch/hermes-agent): the exoself and Datalyst entries in its plugin catalog.
 
 In review:
 
