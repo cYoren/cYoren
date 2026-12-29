@@ -14,12 +14,12 @@ const mark = logo.match(/<path[^>]*\/>/)[0].replace('fill="currentColor"', 'fill
 
 const variants = {
   pt: {
-    eyebrow: "Médico generalista · CRM-SP 000000",
+    eyebrow: "Médico generalista · CRM-SP 297708",
     tagline:
       "<strong>Medicina de emergência e neurologia clínica.</strong> Limeira, Vinhedo e Iracemápolis, SP. Residência em Niedersachsen, Alemanha, em breve.",
   },
   en: {
-    eyebrow: "Generalist physician · CRM-SP 000000",
+    eyebrow: "Generalist physician · CRM-SP 297708",
     tagline:
       "<strong>Emergency medicine and clinical neurology.</strong> Limeira, Vinhedo and Iracemápolis, Brazil. Residency in Niedersachsen, Germany, starting soon.",
   },
