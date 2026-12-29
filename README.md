@@ -13,10 +13,16 @@ Most of what I write is software for a shift: a self-hosted tracker for my own s
 
 ## Contributing to
 
+Merged upstream:
+
 - **[react-pdf](https://github.com/diegomura/react-pdf)** [![GitHub stars](https://img.shields.io/github/stars/diegomura/react-pdf?style=flat&color=gold)](https://github.com/diegomura/react-pdf): a checkbox wrote its value as a literal string, so readers saw a checked box as unchecked.
 - **[OpenNext for AWS](https://github.com/opennextjs/opennextjs-aws)** [![GitHub stars](https://img.shields.io/github/stars/opennextjs/opennextjs-aws?style=flat&color=gold)](https://github.com/opennextjs/opennextjs-aws): rewrites apply every matching rule, the way `next start` does.
-- **[OpenCode](https://github.com/anomalyco/opencode)** [![GitHub stars](https://img.shields.io/github/stars/anomalyco/opencode?style=flat&color=gold)](https://github.com/anomalyco/opencode): punctuation typed with its own key code, and a shell that finished no longer reported as backgrounded.
-- **[Omarchy](https://github.com/omacom/omarchy)** [![GitHub stars](https://img.shields.io/github/stars/omacom/omarchy?style=flat&color=gold)](https://github.com/omacom/omarchy): font names escaped before it rewrites configs, and an optional ASCII Paper wallpaper installer.
+- **[omarchy-widgets](https://github.com/SimonSchubert/omarchy-widgets)** [![GitHub stars](https://img.shields.io/github/stars/SimonSchubert/omarchy-widgets?style=flat&color=gold)](https://github.com/SimonSchubert/omarchy-widgets): a Datalyst tracker widget, local-only by default with optional cloud sync, plus Asciipaper Pro and Puzzlestack launcher faces.
+- **[Hermes Agent](https://github.com/NousResearch/hermes-agent)** [![GitHub stars](https://img.shields.io/github/stars/NousResearch/hermes-agent?style=flat&color=gold)](https://github.com/NousResearch/hermes-agent): the exoself entry in its plugin catalog.
+
+In review:
+
+- **[Omarchy](https://github.com/omacom/omarchy)** [![GitHub stars](https://img.shields.io/github/stars/omacom/omarchy?style=flat&color=gold)](https://github.com/omacom/omarchy): font names escaped before it rewrites configs, an optional ASCII Paper wallpaper installer, and a middle-button scrolling toggle.
 
 ## Open-source works
 
