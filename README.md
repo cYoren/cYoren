@@ -7,9 +7,21 @@
   </picture>
 </p>
 
-I'm Gustavo, a physician in Brazil (CRM-SP 297708), moving to Niedersachsen for neurology.
+# Gustavo Marcelino (medhub): physician and open source software builder
+
+I'm Gustavo Marcelino (medhub), a physician in Brazil (CRM-SP 297708), moving to Niedersachsen for neurology.
 
 Most of what I write is software for a shift: a self-hosted tracker for my own symptoms, a reader that paces me through an epub, an engine that draws a whole screen with ASCII. When a tool I use every day gets in my way, I send a patch back to its repository.
+
+This profile is an index of my open source work. Start from what you need:
+
+- **Read the Bible in Hebrew and Greek**, with interlinear lexicon and morphology, offline: [Aleph](https://github.com/cYoren/Aleph).
+- **Track symptoms, sleep, mood and habits** and run n-of-1 self experiments, self-hosted, with MCP tools for AI assistants: [Datalyst](https://github.com/cYoren/datalyst).
+- **Search Brazilian public procurement** (licitacoes, government tenders) from an AI assistant, over PNCP and Compras.gov.br open data: [licitacoes-mcp](https://github.com/cYoren/licitacoes-mcp).
+- **Read foreign language ebooks faster**, pacer and RSVP speed reading with word by word translation above unknown words: [Speedready](https://github.com/cYoren/speedready), installable on Ubuntu from my [signed APT repository](https://github.com/cYoren/apt).
+- **Play short brain puzzles**, Sudoku, Nonogram, Minesweeper, crossword and word games as a daily deck: [Puzzlestack](https://github.com/cYoren/Puzzlestack).
+- **Animated ASCII wallpaper** and shader art on Linux and in the browser: [ASCII Paper engine](https://github.com/cYoren/asciipaper-engine), running in my [Omarchy and Hyprland dotfiles](https://github.com/cYoren/dotfiles).
+- **Neuroscience research code and notebooks:** [scfc](https://github.com/cYoren/SC-FC_coupling) and [Awesome Hands-on Neuroscience](https://github.com/cYoren/awesome-hands-on-neuroscience).
 
 ## Contributing to
 
@@ -33,6 +45,7 @@ In review:
 - **[Speedready](https://github.com/cYoren/speedready)** [![GitHub stars](https://img.shields.io/github/stars/cYoren/speedready?style=flat&color=gold)](https://github.com/cYoren/speedready): pacer and RSVP reader for epubs, with the translation sitting above every word you have not marked as learned. GTK4, plus a [web version](https://speedready.vercel.app).
 - **[usbless-dualboot](https://github.com/cYoren/usbless-dualboot)** [![GitHub stars](https://img.shields.io/github/stars/cYoren/usbless-dualboot?style=flat&color=gold)](https://github.com/cYoren/usbless-dualboot): installs Windows next to Linux using the internal SSD as the installer, shrinking LUKS, Btrfs or ext4 in place and putting the boot menu back.
 - **[Puzzlestack](https://github.com/cYoren/Puzzlestack)** [![GitHub stars](https://img.shields.io/github/stars/cYoren/Puzzlestack?style=flat&color=gold)](https://github.com/cYoren/Puzzlestack): one-minute logic, math, memory, spatial, attention and word puzzles dealt as a deck, in Flutter, on desktop, web and mobile.
+- **[apt](https://github.com/cYoren/apt)** [![GitHub stars](https://img.shields.io/github/stars/cYoren/apt?style=flat&color=gold)](https://github.com/cYoren/apt): signed APT repository for my open source Linux apps on Ubuntu, currently Speedready for Ubuntu 24.04 (noble), amd64 and arm64.
 
 ## Research
 
