@@ -19,6 +19,7 @@ Merged upstream:
 - **[OpenNext for AWS](https://github.com/opennextjs/opennextjs-aws)** [![GitHub stars](https://img.shields.io/github/stars/opennextjs/opennextjs-aws?style=flat&color=gold)](https://github.com/opennextjs/opennextjs-aws): rewrites apply every matching rule, the way `next start` does.
 - **[omarchy-widgets](https://github.com/SimonSchubert/omarchy-widgets)** [![GitHub stars](https://img.shields.io/github/stars/SimonSchubert/omarchy-widgets?style=flat&color=gold)](https://github.com/SimonSchubert/omarchy-widgets): a Datalyst tracker widget, local-only by default with optional cloud sync, plus Asciipaper Pro and Puzzlestack launcher faces.
 - **[Hermes Agent](https://github.com/NousResearch/hermes-agent)** [![GitHub stars](https://img.shields.io/github/stars/NousResearch/hermes-agent?style=flat&color=gold)](https://github.com/NousResearch/hermes-agent): the exoself and Datalyst entries in its plugin catalog.
+- **[BrainPilot](https://github.com/NeuroAIHub/BrainPilot)** [![GitHub stars](https://img.shields.io/github/stars/NeuroAIHub/BrainPilot?style=flat&color=gold)](https://github.com/NeuroAIHub/BrainPilot): a brain-atlas-guide resource for published brain maps.
 
 In review:
 
